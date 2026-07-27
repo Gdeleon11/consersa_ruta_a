@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Servicios - CONSERSA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#3f5f92",
+                      "on-primary-container": "#7594cb",
+                      "surface-dim": "#d9dadb",
+                      "on-tertiary-fixed-variant": "#41484e",
+                      "inverse-primary": "#aac7ff",
+                      "outline": "#747780",
+                      "on-primary-fixed-variant": "#264779",
+                      "secondary-fixed-dim": "#e4c600",
+                      "on-background": "#191c1d",
+                      "secondary": "#6d5e00",
+                      "industrial-gray": "#212529",
+                      "on-tertiary-fixed": "#161c22",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed": "#ffe251",
+                      "primary-container": "#002b5c",
+                      "error-container": "#ffdad6",
+                      "secondary-container": "#fedc00",
+                      "on-secondary-container": "#706000",
+                      "surface-bright": "#f8f9fa",
+                      "on-tertiary": "#ffffff",
+                      "safety-yellow": "#FFD700",
+                      "primary-fixed-dim": "#aac7ff",
+                      "on-primary-fixed": "#001b3e",
+                      "background": "#f8f9fa",
+                      "tertiary-container": "#262d32",
+                      "on-secondary-fixed-variant": "#524600",
+                      "navy-deep": "#001A35",
+                      "surface": "#f8f9fa",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed-dim": "#c0c7ce",
+                      "on-tertiary-container": "#8d949b",
+                      "primary": "#001736",
+                      "on-secondary-fixed": "#211b00",
+                      "inverse-on-surface": "#f0f1f2",
+                      "on-surface": "#191c1d",
+                      "surface-container-low": "#f3f4f5",
+                      "on-surface-variant": "#43474f",
+                      "surface-container-high": "#e7e8e9",
+                      "outline-variant": "#c4c6d0",
+                      "surface-variant": "#e1e3e4",
+                      "surface-container": "#edeeef",
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#d6e3ff",
+                      "surface-container-highest": "#e1e3e4",
+                      "tertiary": "#12181e",
+                      "tertiary-fixed": "#dce3eb",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-alt": "#EDF0F2",
+                      "error": "#ba1a1a",
+                      "on-secondary": "#ffffff",
+                      "inverse-surface": "#2e3132"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "margin-desktop": "40px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "label-bold": [
+                              "IBM Plex Sans"
+                      ],
+                      "display-lg": [
+                              "IBM Plex Sans"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "IBM Plex Sans"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "IBM Plex Sans"
+                      ],
+                      "headline-lg": [
+                              "IBM Plex Sans"
+                      ]
+              },
+              "fontSize": {
+                      "label-bold": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-industrial-gray docked full-width top-0 border-b border-outline-variant dark:border-outline flat no shadows sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-20">
+<!-- Brand Logo -->
+<a class="font-headline-md text-headline-md text-navy-deep dark:text-primary-fixed-dim uppercase tracking-tighter" href="#">
+                CONSERSA
+            </a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex space-x-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-label-bold text-label-bold hover:text-primary-container dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Inicio</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-bold text-label-bold hover:text-primary-container dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Quiénes somos</a>
+<a class="text-primary dark:text-secondary-fixed border-b-2 border-primary dark:border-secondary-fixed pb-1 font-label-bold text-label-bold opacity-80 transition-opacity" href="#">Servicios</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-bold text-label-bold hover:text-primary-container dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Depots</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-bold text-label-bold hover:text-primary-container dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Grupo Ultramar</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-bold text-label-bold hover:text-primary-container dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Contacto</a>
+</nav>
+<!-- Trailing Action -->
+<div class="hidden md:block">
+<button class="bg-primary-container text-on-primary font-label-bold text-label-bold px-6 py-2 rounded-DEFAULT hover:opacity-90 transition-opacity">
+                    Acceso a plataforma
+                </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary dark:text-primary-fixed">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative h-[614px] min-h-[500px] w-full flex items-center justify-center overflow-hidden bg-navy-deep">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-40 mix-blend-overlay" data-alt="A wide, cinematic shot of a massive, pristine logistics port at dawn. Immense steel shipping containers are perfectly aligned in a rigid grid, reflecting a corporate modernism aesthetic. The lighting is crisp and cool, casting long, dramatic shadows. The color palette is dominated by deep navy blues, bright whites, and subtle industrial grays, conveying institutional stability and heavy-duty precision." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC8D4r1QqY8sR4ZQPgGev1xDLGsXmZaFLZacwlUT1NsbHNJhzQnWbmJhARpgxRXZmzKjo2JGCFYqoiz-Xr2v8XhZtHlPIhEZECQKlFeIJ_WmyNp5MlJMVy-Gs76SubbDrwedfkyC1kzwaBz9p4vjwkczYXJIMD5j88m-gvDSw5tv_HhprHOz7TQ2_VyxXQpyNxznPi75KAIOy6sOmdH8fRWuvNSxnM1kr9T5HwR-aR0Pw_I8hjE_lk')"></div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<h1 class="font-display-lg text-display-lg text-on-primary mb-6">Excelencia en Logística Premium</h1>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-2xl mx-auto mb-10">
+                    Soluciones integrales de almacenaje, inspección y mantenimiento diseñadas para las demandas más rigurosas de la industria portuaria. Precisión a gran escala.
+                </p>
+</div>
+</section>
+<!-- Services Section - Bento Grid Approach -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="mb-16 border-l-4 border-primary pl-6">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Nuestros Servicios</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">Infraestructura de alto rendimiento para el manejo y conservación de activos logísticos.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[400px]">
+<!-- Service 1: Almacenaje (Large) -->
+<div class="md:col-span-8 relative group overflow-hidden border border-outline-variant bg-white">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full transition-transform duration-700 group-hover:scale-105" data-alt="A highly organized, expansive warehouse interior viewed from a high angle. Rows of heavy-duty industrial shelving stretch into the distance, fully stocked with immaculately arranged cargo. The space is illuminated by bright, even fluorescent lighting typical of modern logistical facilities. The aesthetic is clean, rigid, and corporate, utilizing a high-contrast palette of white, gray, and subtle blue accents to emphasize scale and precision." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBMaTlFOF8B-D67OgJbd6y-EtC6AsNnhksb4Gr56j-SWVyzOwmO8RKIO_WWf6Hj_FjAm4-6CxRxR4rRtwiLFuSIos20ufXl_UqxUMWdUSuEIjCbcQ-KOjuBVpHII5TNUbcUIXDSzEu1I12Wm85FMFE9zN7C3nsrYLRC2F7znKxOXhHYp_39EuqKw8KugDLMS88KtRPzRN44aRkPJl9sseAGsnY1G8mZoyvif0RtIIBSAo-Jq87YyNY')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-navy-deep/90 via-navy-deep/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h3 class="font-headline-md text-headline-md text-on-primary mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">warehouse</span> Almacenaje Estratégico
+                            </h3>
+<p class="font-body-md text-body-md text-surface-variant max-w-md mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-4 group-hover:translate-y-0">
+                                Gestión de inventario de alta capacidad con control ambiental y trazabilidad en tiempo real. Espacios adaptables para carga sobredimensionada y consolidada.
+                            </p>
+<a class="inline-flex items-center text-safety-yellow font-label-bold text-label-bold uppercase tracking-wider hover:text-white transition-colors" href="#">
+                                Explorar capacidad <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 2: Inspección (Tall) -->
+<div class="md:col-span-4 relative group overflow-hidden border border-outline-variant bg-navy-deep">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 transition-transform duration-700 group-hover:scale-105 mix-blend-luminosity" data-alt="A close-up shot of a technician in a crisp uniform holding a digital tablet, inspecting a massive steel industrial component. The focus is sharp on the tablet screen and the technician's hands, highlighting precision and modern technology in a heavy-duty setting. The background is a slightly blurred, vast industrial facility. The lighting is bright and technical, emphasizing a high-contrast corporate aesthetic with deep blues and stark whites." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9RGoE6yrcvHMqgF3aCtkqBZL6ngN6SpXYsjiLVlo-0-kvip1QSuDDSRC6_Q0JHFLWLvnpkRM2EJFfpoFmXUz5McvFKltCYi0vKHdWtlQzYQPmTuMLSjw9w9di3TyXZI0A3gHSs_LGbiJCoaUKo_lcFM9Bg-i6meNHU1HRuHBIkNsdBwdfA6EilI4BOk1VcIicMzfOWH5cV4i_u4tB9ohM9mSjTFNPpmlYRH-wT9RyouBUA7BwDlg')"></div>
+<div class="absolute inset-0 bg-navy-deep/40 group-hover:bg-navy-deep/20 transition-colors duration-300"></div>
+<div class="absolute top-0 left-0 p-8 w-full h-full flex flex-col justify-end">
+<h3 class="font-headline-md text-headline-md text-on-primary mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined">fact_check</span> Inspección Técnica
+                            </h3>
+<p class="font-body-md text-body-md text-surface-variant mb-6">
+                                Evaluaciones estructurales detalladas bajo normativas internacionales. Reportes digitales inmediatos [PENDIENTE DE VALIDACIÓN TÉCNICA].
+                            </p>
+<button class="border border-surface-variant text-on-primary font-label-bold text-label-bold py-3 px-4 hover:bg-white hover:text-primary transition-colors mt-auto w-fit">
+                                Ver Protocolos
+                            </button>
+</div>
+</div>
+<!-- Service 3: Limpieza (Square) -->
+<div class="md:col-span-6 relative group overflow-hidden border border-outline-variant bg-surface-bright flex flex-col p-8">
+<div class="mb-6 h-16 w-16 bg-surface-tint/10 flex items-center justify-center rounded-DEFAULT">
+<span class="material-symbols-outlined text-[32px] text-primary">sanitizer</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Acondicionamiento y Limpieza</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-auto max-w-lg">
+                            Procesos de sanitización industrial y preparación de unidades para carga especializada. Garantizamos estándares grado alimenticio y químico mediante protocolos de alta presión.
+                        </p>
+<div class="mt-8 border-t border-outline-variant pt-6 flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">ISO 9001 Cert</span>
+<a class="text-primary font-label-bold text-label-bold hover:text-surface-tint transition-colors flex items-center gap-1" href="#">
+                                Detalles <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Service 4: Reparación (Square Image) -->
+<div class="md:col-span-6 relative group overflow-hidden border border-outline-variant">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full transition-transform duration-700 group-hover:scale-105" data-alt="Sparks flying in a high-tech industrial repair facility as a skilled worker welds a large, structural steel beam. The scene is dynamic yet orderly, capturing the essence of heavy-duty maintenance. The lighting focuses intensely on the bright blue and white sparks against the dark, imposing machinery in the background. The aesthetic is robust, industrial, and highly professional, utilizing the corporate color palette of deep blues and stark contrasts." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJi26GNHErOJWAMBxLekV2raP3f8l3KxdeQtqamtiNBhQr9mvgGmPqporR2Plq6Fw95PMGGuXwdTGofXpZfJmgIhtup0NHG48dvzNF9oz5xCXUgvPPWiMjIzJj18nTcYjiloepAnL8gvX7SBDyBRDl63DnmhtOjSZ3mCdMYhdsaeDC9d2WVsh_n7UL6YIbZG3ZI7l09YJn0uFLwX3MJKOfPRCgRWukoiJ1RRiC-7C8oF7drnH3m4I')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-primary/40"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-center">
+<h3 class="font-headline-md text-headline-md text-on-primary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined">build</span> Mantenimiento y Reparación
+                            </h3>
+<ul class="space-y-4 mb-8">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-safety-yellow text-[20px] mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-surface-variant">Soldadura estructural certificada</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-safety-yellow text-[20px] mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-surface-variant">Reemplazo de paneles y marcos</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-safety-yellow text-[20px] mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-surface-variant">Tratamiento anticorrosivo</span>
+</li>
+</ul>
+<a class="inline-block bg-safety-yellow text-primary font-label-bold text-label-bold px-6 py-3 rounded-DEFAULT hover:bg-secondary-container transition-colors w-fit" href="#">
+                                Solicitar Cotización
+                            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 bg-surface-container-low border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">¿Listo para optimizar su cadena de suministro?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">
+                    Contacte a nuestro equipo de especialistas para diseñar una solución logística a la medida de sus requerimientos operativos.
+                </p>
+<button class="bg-primary-container text-on-primary font-label-bold text-label-bold px-8 py-4 rounded-DEFAULT hover:bg-primary transition-colors flex items-center gap-2 mx-auto">
+                    Contactar a Ventas <span class="material-symbols-outlined">mail</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-industrial-gray dark:bg-navy-deep full-width relative border-t-4 border-safety-yellow flat no shadows">
+<div class="w-full py-16 px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Column 1: Brand & Copyright -->
+<div class="flex flex-col gap-6">
+<span class="font-headline-lg text-headline-lg text-safety-yellow">CONSERSA</span>
+<p class="font-body-md text-body-md text-on-primary dark:text-on-primary-fixed">
+                    © 2024 CONSERSA. Miembro de Grupo Ultramar. Todos los derechos reservados.
+                </p>
+</div>
+<!-- Column 2: Links -->
+<div class="flex flex-col gap-4">
+<a class="font-body-md text-body-md text-surface-variant dark:text-outline-variant hover:text-white transition-colors" href="#">Aviso Legal</a>
+<a class="font-body-md text-body-md text-surface-variant dark:text-outline-variant hover:text-white transition-colors" href="#">Política de Privacidad</a>
+<a class="font-body-md text-body-md text-surface-variant dark:text-outline-variant hover:text-white transition-colors" href="#">Términos de Servicio</a>
+</div>
+<!-- Column 3: More Links -->
+<div class="flex flex-col gap-4">
+<a class="font-body-md text-body-md text-surface-variant dark:text-outline-variant hover:text-white transition-colors" href="#">Sostenibilidad</a>
+<a class="font-body-md text-body-md text-surface-variant dark:text-outline-variant hover:text-white transition-colors" href="#">Certificaciones</a>
+</div>
+</div>
+</footer>
+</body></html>

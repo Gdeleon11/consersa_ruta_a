@@ -1,0 +1,29 @@
+PAQUETE DE LOGOS — CONSERSA / ULTRAMAR
+======================================
+
+Contenido
+---------
+ULTRAMAR
+- Ultramar_logo_vector.svg: reconstrucción vectorial editable por colores.
+- Ultramar_logo_vector_4x.png / .pdf / .eps: exportaciones de alta resolución y formatos editables.
+- Ultramar_logo_transparent.png: PNG transparente.
+- Ultramar_isotipo_transparent.png: símbolo separado.
+
+CONSERSA
+- CONSERSA_logo_editable_hybrid.svg: versión recomendada para diseño. El gráfico superior está separado como imagen de alta resolución y el nombre está trazado como vector.
+- CONSERSA_logo_vector_simplified.svg: reconstrucción completamente vectorial, simplificada y editable; puede variar ligeramente respecto del raster original.
+- CONSERSA_logo_clean_transparent_4x.png: versión limpia y transparente de alta resolución.
+- CONSERSA_logo_clean_white_4x.png: versión de alta resolución sobre fondo blanco.
+- CONSERSA_isotipo_clean_transparent.png: montacargas y contenedores separados.
+- CONSERSA_wordmark_vector.svg: nombre CONSERSA trazado como vector.
+- Archivos PDF y EPS: editables en Illustrator, Affinity Designer, CorelDRAW e Inkscape.
+
+Advertencia importante
+----------------------
+Estos archivos son reconstrucciones realizadas a partir de los raster proporcionados. No sustituyen los archivos maestros oficiales de marca. Antes de impresión de gran formato, rotulación o uso institucional definitivo, conviene solicitar al propietario de cada marca el SVG, EPS, AI o PDF vectorial oficial y validar proporciones, colores y áreas de seguridad.
+
+Uso recomendado en Stitch
+-------------------------
+- Ultramar_logo_vector.svg
+- CONSERSA_logo_editable_hybrid.svg
+- PNG transparentes como respaldo de previsualización.

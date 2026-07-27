@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Depots - CONSERSA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#001736",
+                        "on-primary-fixed": "#001b3e",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#aac7ff",
+                        "industrial-gray": "#212529",
+                        "surface-tint": "#3f5f92",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e1e3e4",
+                        "inverse-surface": "#2e3132",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-dim": "#d9dadb",
+                        "primary-container": "#002b5c",
+                        "on-secondary-container": "#706000",
+                        "outline-variant": "#c4c6d0",
+                        "safety-yellow": "#FFD700",
+                        "tertiary-fixed-dim": "#c0c7ce",
+                        "on-surface-variant": "#43474f",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e7e8e9",
+                        "tertiary": "#12181e",
+                        "on-tertiary-fixed-variant": "#41484e",
+                        "secondary": "#6d5e00",
+                        "surface-alt": "#EDF0F2",
+                        "on-background": "#191c1d",
+                        "tertiary-fixed": "#dce3eb",
+                        "secondary-fixed": "#ffe251",
+                        "on-tertiary-fixed": "#161c22",
+                        "tertiary-container": "#262d32",
+                        "on-secondary-fixed": "#211b00",
+                        "background": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#524600",
+                        "on-tertiary-container": "#8d949b",
+                        "on-surface": "#191c1d",
+                        "secondary-fixed-dim": "#e4c600",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#edeeef",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#264779",
+                        "outline": "#747780",
+                        "navy-deep": "#001A35",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-fixed-dim": "#aac7ff",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-container": "#fedc00",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#7594cb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-desktop": "40px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["IBM Plex Sans"],
+                        "headline-md": ["IBM Plex Sans"],
+                        "headline-lg": ["IBM Plex Sans"],
+                        "display-lg": ["IBM Plex Sans"],
+                        "headline-lg-mobile": ["IBM Plex Sans"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col font-body-md">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 bg-surface border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-20">
+<!-- Brand Logo -->
+<a class="font-display-lg text-display-lg font-bold text-primary flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 40px;">anchor</span>
+                CONSERSA
+            </a>
+<!-- Navigation Links -->
+<ul class="hidden md:flex gap-8 items-center h-full">
+<li class="h-full flex items-center">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary transition-colors duration-200 h-full flex items-center px-2" href="#">Inicio</a>
+</li>
+<li class="h-full flex items-center">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary transition-colors duration-200 h-full flex items-center px-2" href="#">Quiénes somos</a>
+</li>
+<li class="h-full flex items-center">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary transition-colors duration-200 h-full flex items-center px-2" href="#">Servicios</a>
+</li>
+<li class="h-full flex items-center">
+<a class="font-label-bold text-label-bold text-primary border-b-2 border-primary h-full flex items-center px-2" href="#">Depots</a>
+</li>
+<li class="h-full flex items-center">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary transition-colors duration-200 h-full flex items-center px-2" href="#">Grupo Ultramar</a>
+</li>
+<li class="h-full flex items-center">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary transition-colors duration-200 h-full flex items-center px-2" href="#">Contacto</a>
+</li>
+</ul>
+<!-- Trailing Action -->
+<div class="hidden md:block">
+<button class="bg-primary-container text-on-primary font-label-bold text-label-bold px-6 py-3 rounded hover:bg-primary transition-colors duration-200">
+                    Acceso a plataforma
+                </button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col">
+<!-- Header Section -->
+<header class="bg-surface-container-low py-16 px-margin-desktop border-b border-outline-variant">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-8">
+<div class="max-w-3xl">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Nuestros Depots</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            Instalaciones estratégicas diseñadas para operaciones logísticas de alto rendimiento. Infraestructura de clase mundial en los principales puertos para garantizar la eficiencia de su cadena de suministro.
+                        </p>
+</div>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 bg-secondary text-on-primary font-label-bold text-label-bold px-6 py-3 rounded hover:bg-on-secondary-container transition-colors duration-200">
+<span class="material-symbols-outlined">download</span>
+                            Brochure Técnico
+                        </button>
+</div>
+</div>
+</div>
+</header>
+<!-- Interactive Map Section (Bento Grid Style) -->
+<section class="py-16 px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Map Canvas -->
+<div class="col-span-1 lg:col-span-8 bg-surface-container border border-outline-variant rounded-lg overflow-hidden relative min-h-[500px] flex flex-col">
+<div class="bg-primary text-on-primary py-3 px-6 border-b border-outline-variant flex justify-between items-center">
+<h2 class="font-headline-md text-headline-md">Mapa Operativo [PENDIENTE]</h2>
+<div class="flex gap-2">
+<span class="bg-surface-tint text-on-primary px-2 py-1 rounded text-xs font-label-bold">Vista Satelital</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-1 rounded text-xs font-label-bold">Esquema</span>
+</div>
+</div>
+<div class="flex-grow relative bg-surface-dim flex items-center justify-center p-8">
+<!-- Placeholder for actual map -->
+<div class="absolute inset-0 opacity-20" data-alt="An expansive, high-angle aerial view of a busy industrial port facility, featuring massive cargo ships docked alongside concrete piers. The scene is bathed in clear, bright daylight typical of a coastal light-mode aesthetic. Rows of vibrant shipping containers are neatly stacked in a rigid grid pattern, reflecting meticulous logistical organization. Towering metallic cranes in deep navy and industrial gray stand out against the pale blue water and sky, conveying scale and precision." data-location="Guatemala" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBuGQxO-lzCSThzz5iZIk5NaRWgei0X7SjV0AnG-jlto78eRsXfeAjtfifGZCQYHB7dnzbWJOBauTysr4vz_4jmvhqTgXfG_2arnhC0BoihgiT6j2-vJo__OafCXywutibm9K3bappxn2h0DvbWntrjC2vBhUL7eQVHb_akJ1Wkl8qpqAZcybBYJDoRmAWhJJCm1ZusE0EQiV6r3vVBRRejyIsTy_O97-9rmOsHsNEnnICVG4LSyPE')"></div>
+<div class="relative z-10 text-center max-w-md bg-surface p-6 border border-outline-variant rounded shadow-sm">
+<span class="material-symbols-outlined text-4xl text-outline mb-4">map</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Integración de Mapa en Progreso</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                    El visor interactivo de terminales está siendo configurado con datos en tiempo real de capacidad y estado operativo.
+                                </p>
+</div>
+</div>
+</div>
+<!-- Quick Stats / Status -->
+<div class="col-span-1 lg:col-span-4 flex flex-col gap-gutter">
+<!-- Global Capacity -->
+<div class="bg-surface border border-outline-variant rounded-lg p-6">
+<h3 class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-wider mb-4">Capacidad Global</h3>
+<div class="flex items-end gap-2 mb-2">
+<span class="font-display-lg text-display-lg text-primary">12.5K</span>
+<span class="font-body-md text-body-md text-outline pb-2">TEUs</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full" style="width: 78%"></div>
+</div>
+<div class="flex justify-between mt-2 font-label-sm text-label-sm text-on-surface-variant">
+<span>Ocupación Actual</span>
+<span class="font-bold text-primary">78%</span>
+</div>
+</div>
+<!-- Safety Metric -->
+<div class="bg-surface border border-outline-variant rounded-lg p-6 flex items-start gap-4">
+<div class="bg-green-100 text-green-800 p-3 rounded-full flex-shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Cero Incidentes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Últimos 142 días operativos. Certificación de seguridad portuaria nivel 3.</p>
+</div>
+</div>
+<!-- Connection Alert -->
+<div class="bg-surface-container border border-outline-variant rounded-lg p-6 flex flex-col justify-center h-full">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-3 h-3 rounded-full bg-safety-yellow animate-pulse"></div>
+<span class="font-label-bold text-label-bold text-on-secondary-container">Aviso Operativo</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                Mantenimiento programado en la puerta principal del Depot Quetzal. Posibles retrasos leves en el ingreso terrestre.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Facilities Technical Details -->
+<section class="py-16 px-margin-desktop bg-surface-container-low border-t border-outline-variant">
+<div class="max-w-container-max mx-auto">
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary">Especificaciones de Instalaciones</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-4">
+                        Datos técnicos y capacidades operativas de nuestros principales nodos logísticos. Diseñados para soportar carga pesada y flujo constante.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Puerto Quetzal -->
+<div class="bg-surface border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+<div class="h-48 relative border-b border-outline-variant">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A pristine, highly organized shipping container depot in Puerto Quetzal during midday. The bright, clear light-mode aesthetic highlights the crisp lines of the stacked containers in subtle shades of industrial gray and navy blue. A massive heavy-duty reach stacker is perfectly aligned in the foreground, moving a container with precision. The ground is immaculate concrete, emphasizing the structured, corporate modernism of the facility." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDO_v3ToGntAQT2HXqVV4h2HDkxFX8ltMI3rUOGmPMFd9OUWFSk3BbKmBFD0nSAPAxlxlgcvQ3OOkHVHP1tvOS_yayuo1CWYjpOXsy-BDzatVGvSjdZgLqFjPwZ3PlCw0qE3c1_inh4smMIy7KgS_hlVCJd9pajkTp0dS57xKAhcE30Zv0zC41NJ9tDt-5yDHpQQGMsdIAex1fLe4NZGd3G6ApM0a83T1ktSn9RwyjVSgAsnkDf3sI')"></div>
+<div class="absolute top-4 right-4 bg-surface text-primary font-label-bold text-label-bold px-3 py-1 rounded shadow-sm border border-outline-variant flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+                                Operativo
+                            </div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Depot Puerto Quetzal</h3>
+<span class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                                        Pacífico, Guatemala
+                                    </span>
+</div>
+<span class="bg-primary text-on-primary font-label-bold text-label-bold px-2 py-1 rounded text-xs">HQ</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="border border-outline-variant rounded p-3 bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-outline block mb-1">Área Total</span>
+<span class="font-headline-md text-headline-md text-primary">45,000 <span class="text-sm">m²</span></span>
+</div>
+<div class="border border-outline-variant rounded p-3 bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-outline block mb-1">Capacidad Estática</span>
+<span class="font-headline-md text-headline-md text-primary">8,500 <span class="text-sm">TEUs</span></span>
+</div>
+</div>
+<h4 class="font-label-bold text-label-bold text-primary border-b border-outline-variant pb-2 mb-4">Equipamiento Técnico</h4>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl">precision_manufacturing</span>
+<span>5 Reach Stackers de última generación (cap. 45 ton)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl">electric_car</span>
+<span>240 Plugs para contenedores refrigerados (Reefers)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl">warehouse</span>
+<span>Taller de reparación PTI certificado IICL</span>
+</li>
+</ul>
+<button class="w-full mt-8 bg-surface-container border border-primary text-primary font-label-bold text-label-bold py-3 rounded hover:bg-primary-fixed transition-colors duration-200">
+                                Ver Detalles Técnicos
+                            </button>
+</div>
+</div>
+<!-- Santo Tomás de Castilla -->
+<div class="bg-surface border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+<div class="h-48 relative border-b border-outline-variant">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A clean, functional view of the Santo Tomás de Castilla depot under a slightly overcast, bright sky. The aesthetic is corporate and structured, with perfectly aligned rows of intermodal containers dominating the midground. In the foreground, a heavily reinforced concrete staging area is marked with precise yellow painted lines indicating traffic flow and safety zones. The mood is industrious, precise, and highly reliable, focusing on the infrastructure." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBAf8A9qA3QosUmN-s9ASCWCvHI2wV3zhArxvZFnRTtkCu1TvZcayQQMeDY4G1rPRDfB4ev8xBRl8v_Js5Jd-0W2CXkI4DRlCupGwlU4DNqNxNKMc6JC2K1FSy6y9AdpE74lZWw7pmwyhOnJhNSf2rc0qKNQXdOwOW_-57a6w88L1u_p1bbmGNybcW17QAZUuOIWS4CMKuVfKYG4PQJypkwBbvICJpq5FngukXwWH9bvPmMmzuGOVA')"></div>
+<div class="absolute top-4 right-4 bg-surface text-primary font-label-bold text-label-bold px-3 py-1 rounded shadow-sm border border-outline-variant flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+                                Operativo
+                            </div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Depot Santo Tomás</h3>
+<span class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                                        Atlántico, Guatemala
+                                    </span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="border border-outline-variant rounded p-3 bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-outline block mb-1">Área Total</span>
+<span class="font-headline-md text-headline-md text-primary">28,000 <span class="text-sm">m²</span></span>
+</div>
+<div class="border border-outline-variant rounded p-3 bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-outline block mb-1">Capacidad Estática</span>
+<span class="font-headline-md text-headline-md text-primary">4,000 <span class="text-sm">TEUs</span></span>
+</div>
+</div>
+<h4 class="font-label-bold text-label-bold text-primary border-b border-outline-variant pb-2 mb-4">Equipamiento Técnico</h4>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl">precision_manufacturing</span>
+<span>3 Top Loaders (cap. 40 ton)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl">electric_car</span>
+<span>120 Plugs para contenedores refrigerados</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl">cleaning_services</span>
+<span>Estación de lavado automatizado de alta presión</span>
+</li>
+</ul>
+<button class="w-full mt-8 bg-surface-container border border-primary text-primary font-label-bold text-label-bold py-3 rounded hover:bg-primary-fixed transition-colors duration-200">
+                                Ver Detalles Técnicos
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary mt-auto border-t border-navy-deep">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-16 max-w-container-max mx-auto">
+<!-- Brand & Copyright -->
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<div class="font-headline-lg text-headline-lg font-bold text-secondary">
+                    CONSERSA
+                </div>
+<p class="font-body-md text-body-md text-on-primary-container mt-4">
+                    © 2024 CONSERSA. Parte de Grupo Ultramar. Todos los derechos reservados.
+                </p>
+</div>
+<!-- Links Column 1 -->
+<div class="col-span-1 flex flex-col gap-3">
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline decoration-secondary-fixed underline-offset-4" href="#">Inicio</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline decoration-secondary-fixed underline-offset-4" href="#">Servicios</a>
+<a class="font-label-sm text-label-sm text-secondary font-bold" href="#">Depots</a>
+</div>
+<!-- Links Column 2 -->
+<div class="col-span-1 flex flex-col gap-3">
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline decoration-secondary-fixed underline-offset-4" href="#">Contacto</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline decoration-secondary-fixed underline-offset-4" href="#">Acceso a plataforma</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline decoration-secondary-fixed underline-offset-4" href="#">Privacy Policy</a>
+</div>
+<!-- Structural Empty Column for alignment based on grid -->
+<div class="col-span-1 hidden md:block"></div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Quiénes somos - CONSERSA</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#001736",
+                        "on-primary-fixed": "#001b3e",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#aac7ff",
+                        "industrial-gray": "#212529",
+                        "surface-tint": "#3f5f92",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e1e3e4",
+                        "inverse-surface": "#2e3132",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-dim": "#d9dadb",
+                        "primary-container": "#002b5c",
+                        "on-secondary-container": "#706000",
+                        "outline-variant": "#c4c6d0",
+                        "safety-yellow": "#FFD700",
+                        "tertiary-fixed-dim": "#c0c7ce",
+                        "on-surface-variant": "#43474f",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e7e8e9",
+                        "tertiary": "#12181e",
+                        "on-tertiary-fixed-variant": "#41484e",
+                        "secondary": "#6d5e00",
+                        "surface-alt": "#EDF0F2",
+                        "on-background": "#191c1d",
+                        "tertiary-fixed": "#dce3eb",
+                        "secondary-fixed": "#ffe251",
+                        "on-tertiary-fixed": "#161c22",
+                        "tertiary-container": "#262d32",
+                        "on-secondary-fixed": "#211b00",
+                        "background": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#524600",
+                        "on-tertiary-container": "#8d949b",
+                        "on-surface": "#191c1d",
+                        "secondary-fixed-dim": "#e4c600",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#edeeef",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#264779",
+                        "outline": "#747780",
+                        "navy-deep": "#001A35",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-fixed-dim": "#aac7ff",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-container": "#fedc00",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#7594cb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-desktop": "40px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["IBM Plex Sans"],
+                        "headline-md": ["IBM Plex Sans"],
+                        "headline-lg": ["IBM Plex Sans"],
+                        "display-lg": ["IBM Plex Sans"],
+                        "headline-lg-mobile": ["IBM Plex Sans"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar (Shared Component) - Mobile Hidden Links, Hamburger Icon Placeholder -->
+<header class="bg-surface border-b border-outline-variant full-width sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile h-16">
+<div class="font-headline-md text-headline-md text-navy-deep uppercase tracking-tighter">
+                CONSERSA
+            </div>
+<!-- Mobile Menu Toggle -->
+<button aria-label="Menu" class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<!-- Desktop Navigation Links (Hidden on Mobile) -->
+<nav class="hidden md:flex space-x-unit items-center">
+<a class="font-label-bold text-label-bold px-4 py-2 text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Inicio</a>
+<a class="font-label-bold text-label-bold px-4 py-2 text-primary border-b-2 border-primary pb-1 hover:text-primary-container transition-colors duration-200 opacity-80 transition-opacity" href="#">Quiénes somos</a>
+<a class="font-label-bold text-label-bold px-4 py-2 text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Servicios</a>
+<a class="font-label-bold text-label-bold px-4 py-2 text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Depots</a>
+<a class="font-label-bold text-label-bold px-4 py-2 text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Grupo Ultramar</a>
+<a class="font-label-bold text-label-bold px-4 py-2 text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Contacto</a>
+<a class="font-label-bold text-label-bold bg-primary-container text-on-primary px-6 py-2 rounded ml-4" href="#">Acceso a plataforma</a>
+</nav>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow">
+<!-- Hero Section - Corporate Solid -->
+<section class="relative w-full py-16 md:py-24 bg-primary text-on-primary border-b-4 border-safety-yellow flex flex-col justify-center px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto w-full z-10 relative">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-lg md:text-display-lg mb-4 max-w-2xl">
+                    Excelencia logística y portuaria desde 2004.
+                </h1>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-xl">
+                    Somos el pilar operativo de terminales portuarios, garantizando eficiencia, seguridad y continuidad operativa en cada contenedor que movemos.
+                </p>
+</div>
+<!-- Background Image overlay logic for a corporate feel -->
+<div class="absolute inset-0 z-0 opacity-20" data-alt="A highly detailed industrial port setting at dawn. Massive cargo cranes towering over a calm sea, steel containers neatly stacked in a rigid grid pattern. The lighting is cool, corporate, and crisp, casting sharp architectural shadows. The color palette emphasizes deep navy blues, steely grays, and bright safety yellow accents. Corporate Modernism aesthetic, high-contrast and professional." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-7ACIrWb5ASidHU22luHvlub5cZdSh9J8UTFrPCZtuwaCGCT6e0n0kMtQkND9IalAPBUTO1lS2UxjiOvbqYFvU_F0CMaMBPD7Cnmu3_9B7IYuFdq1oFk4AmRVlDvo19gaKqVNuHKnkpj3nJCJa1SP_NrtHrcKDWHrALKc1USXpOzjQ0S2IhS6odw3hNmB9NA-wOKdwShfqelvtX1CWy3mzmLhD_zC1f_swT6JJVuYCJtrLhoRBH0')"></div>
+</section>
+<!-- Our Story & Grupo Ultramar - Asymmetric Layout -->
+<section class="py-16 px-margin-mobile md:px-margin-desktop bg-surface max-w-container-max mx-auto w-full">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Story Column -->
+<div class="md:col-span-7 space-y-6">
+<div class="flex items-center space-x-2 text-primary-container mb-2">
+<span class="material-symbols-outlined" data-icon="history" style="font-variation-settings: 'FILL' 1;">history</span>
+<h2 class="font-label-bold text-label-bold uppercase tracking-widest text-primary-container">Nuestra Historia</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Fundada en 2004, CONSERSA nació con la visión de estructurar servicios logísticos de alta fiabilidad para el sector naviero. A lo largo de casi dos décadas, hemos consolidado operaciones en los principales puertos, implementando protocolos estrictos que aseguran la máxima eficiencia en depósitos y terminales. Nuestra evolución técnica y humana nos posiciona como referentes de solidez institucional.
+                    </p>
+<div class="mt-8 pt-8 border-t border-outline-variant">
+<div class="flex items-center space-x-2 text-primary-container mb-2">
+<span class="material-symbols-outlined" data-icon="corporate_fare" style="font-variation-settings: 'FILL' 1;">corporate_fare</span>
+<h3 class="font-label-bold text-label-bold uppercase tracking-widest text-primary-container">Respaldo Grupo Ultramar</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Ser parte de Grupo Ultramar significa operar bajo estándares internacionales incuestionables. Este respaldo corporativo nos dota de la capacidad financiera, estructural y tecnológica para afrontar proyectos de gran escala, garantizando a nuestros clientes una continuidad de negocio inquebrantable en la cadena de suministro global.
+                        </p>
+</div>
+</div>
+<!-- Metrics/Visual Column -->
+<div class="md:col-span-4 md:col-start-9 flex flex-col gap-unit">
+<div class="bg-surface-container-low border border-outline-variant p-6 rounded flex items-start gap-4">
+<div class="p-3 bg-safety-yellow rounded">
+<span class="material-symbols-outlined text-navy-deep" data-icon="anchor">anchor</span>
+</div>
+<div>
+<span class="font-headline-md text-headline-md block text-primary">[PENDIENTE]</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Años de experiencia</span>
+</div>
+</div>
+<div class="bg-surface-container-low border border-outline-variant p-6 rounded flex items-start gap-4">
+<div class="p-3 bg-primary-container rounded">
+<span class="material-symbols-outlined text-on-primary" data-icon="directions_boat">directions_boat</span>
+</div>
+<div>
+<span class="font-headline-md text-headline-md block text-primary">[PENDIENTE]</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Operaciones anuales</span>
+</div>
+</div>
+<div class="h-48 rounded border border-outline-variant relative overflow-hidden mt-4">
+<img class="object-cover w-full h-full" data-alt="A highly detailed close-up of a heavy industrial container hook securing a cargo box. Sharp focus on the massive steel mechanics, painted in safety yellow, contrasting against a backdrop of deep navy blue corporate shipping containers. Crisp lighting highlights the robust engineering and structural integrity of the port machinery. Corporate institutional visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZQ5DG-fg_nHWIFWeS0q9ALPFQcGqv6ASTaDG4mK9WMmAjFtDdxk58md3Y80NmRNKHX_EWjI0nLlpWk54KmKKY2PjAlxONRdPDxbKTjFU8nFZmEDLA7L5HVLINEz8dbTmIJI6v_Dn-pfACSGNhDu-_3mpqVeuMD2KuWPVIRSBOWmMQHKnDQosZYtbvMJ-kjAswehz-_eNkoNvtdPw-K5UuICqZZ88Unaf1SyRsdQmW-kAKX3I6NaU"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Vision - Solid Cards -->
+<section class="py-16 px-margin-mobile md:px-margin-desktop bg-surface-container-low border-y border-outline-variant">
+<div class="max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Mission Card -->
+<div class="bg-surface border border-outline-variant p-8 rounded-lg relative overflow-hidden group hover:shadow-lg transition-shadow duration-300">
+<div class="absolute top-0 right-0 w-16 h-16 bg-primary-container rounded-bl-full -mr-8 -mt-8 opacity-20 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex items-center space-x-3 mb-6">
+<span class="material-symbols-outlined text-primary-container text-3xl" data-icon="flag">flag</span>
+<h3 class="font-headline-md text-headline-md text-primary">Misión</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Proveer servicios portuarios y logísticos integrales con precisión industrial. Asegurar la integridad de la carga, optimizar los tiempos de ciclo y mantener un entorno de trabajo con cero incidentes, soportando de manera robusta la cadena operativa de nuestros clientes institucionales.
+                    </p>
+</div>
+<!-- Vision Card -->
+<div class="bg-surface border border-outline-variant p-8 rounded-lg relative overflow-hidden group hover:shadow-lg transition-shadow duration-300">
+<div class="absolute top-0 right-0 w-16 h-16 bg-safety-yellow rounded-bl-full -mr-8 -mt-8 opacity-20 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex items-center space-x-3 mb-6">
+<span class="material-symbols-outlined text-primary-container text-3xl" data-icon="visibility">visibility</span>
+<h3 class="font-headline-md text-headline-md text-primary">Visión</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Consolidarnos como el operador logístico portuario más confiable de la región, liderando mediante la innovación en procesos técnicos de infraestructura, sustentabilidad operativa y el firme compromiso con la excelencia forjada por el estándar Ultramar.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-industrial-gray w-full py-16 px-margin-mobile md:px-margin-desktop border-t-4 border-safety-yellow">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Brand -->
+<div class="flex flex-col gap-4">
+<span class="font-headline-lg text-headline-lg text-safety-yellow">CONSERSA</span>
+<p class="font-body-md text-body-md text-on-primary">
+                    © 2024 CONSERSA. Miembro de Grupo Ultramar. Todos los derechos reservados.
+                </p>
+</div>
+<!-- Links Column 1 -->
+<div class="flex flex-col gap-2">
+<a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Aviso Legal</a>
+<a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Política de Privacidad</a>
+<a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Términos de Servicio</a>
+</div>
+<!-- Links Column 2 -->
+<div class="flex flex-col gap-2">
+<a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Sostenibilidad</a>
+<a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Certificaciones</a>
+</div>
+</div>
+</footer>
+</body></html>

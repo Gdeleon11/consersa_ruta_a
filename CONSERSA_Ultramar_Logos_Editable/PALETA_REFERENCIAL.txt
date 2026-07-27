@@ -1,0 +1,3 @@
+Ultramar azul reconstruido: #0568A8
+Ultramar negro reconstruido: #050708
+CONSERSA: conservar colores del archivo original; la versión vector simplificada utiliza una paleta derivada automáticamente del raster.

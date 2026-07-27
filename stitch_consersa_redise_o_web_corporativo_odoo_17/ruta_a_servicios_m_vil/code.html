@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CONSERSA - Servicios</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#001736",
+                      "on-primary-fixed": "#001b3e",
+                      "on-primary": "#ffffff",
+                      "inverse-primary": "#aac7ff",
+                      "industrial-gray": "#212529",
+                      "surface-tint": "#3f5f92",
+                      "on-error-container": "#93000a",
+                      "surface-variant": "#e1e3e4",
+                      "inverse-surface": "#2e3132",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-dim": "#d9dadb",
+                      "primary-container": "#002b5c",
+                      "on-secondary-container": "#706000",
+                      "outline-variant": "#c4c6d0",
+                      "safety-yellow": "#FFD700",
+                      "tertiary-fixed-dim": "#c0c7ce",
+                      "on-surface-variant": "#43474f",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#f8f9fa",
+                      "inverse-on-surface": "#f0f1f2",
+                      "on-error": "#ffffff",
+                      "surface-container-high": "#e7e8e9",
+                      "tertiary": "#12181e",
+                      "on-tertiary-fixed-variant": "#41484e",
+                      "secondary": "#6d5e00",
+                      "surface-alt": "#EDF0F2",
+                      "on-background": "#191c1d",
+                      "tertiary-fixed": "#dce3eb",
+                      "secondary-fixed": "#ffe251",
+                      "on-tertiary-fixed": "#161c22",
+                      "tertiary-container": "#262d32",
+                      "on-secondary-fixed": "#211b00",
+                      "background": "#f8f9fa",
+                      "on-secondary-fixed-variant": "#524600",
+                      "on-tertiary-container": "#8d949b",
+                      "on-surface": "#191c1d",
+                      "secondary-fixed-dim": "#e4c600",
+                      "on-secondary": "#ffffff",
+                      "surface-container": "#edeeef",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed-variant": "#264779",
+                      "outline": "#747780",
+                      "navy-deep": "#001A35",
+                      "surface-container-highest": "#e1e3e4",
+                      "primary-fixed-dim": "#aac7ff",
+                      "primary-fixed": "#d6e3ff",
+                      "surface-bright": "#f8f9fa",
+                      "secondary-container": "#fedc00",
+                      "error-container": "#ffdad6",
+                      "on-primary-container": "#7594cb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "margin-desktop": "40px",
+                      "container-max": "1280px",
+                      "margin-mobile": "16px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-bold": [
+                              "IBM Plex Sans"
+                      ],
+                      "headline-md": [
+                              "IBM Plex Sans"
+                      ],
+                      "headline-lg": [
+                              "IBM Plex Sans"
+                      ],
+                      "display-lg": [
+                              "IBM Plex Sans"
+                      ],
+                      "headline-lg-mobile": [
+                              "IBM Plex Sans"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-bold": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col min-h-screen">
+<!-- TopNavBar (Mobile Optimized - Hiding links, showing brand and menu icon) -->
+<header class="bg-surface border-b border-outline-variant full-width top-0 z-50 sticky">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<!-- Brand Logo -->
+<a class="font-headline-md text-headline-md text-navy-deep uppercase tracking-tighter" href="#">
+                CONSERSA
+            </a>
+<!-- Mobile Menu Icon (Placeholder for interaction) -->
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+<!-- Desktop Navigation (Hidden on mobile) -->
+<nav class="hidden md:flex items-center space-x-gutter">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Inicio</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Quiénes somos</a>
+<a class="font-label-bold text-label-bold text-primary border-b-2 border-primary pb-1 hover:text-primary-container transition-colors duration-200" href="#">Servicios</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Depots</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Grupo Ultramar</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Contacto</a>
+<button class="bg-primary text-on-primary font-label-bold text-label-bold px-4 py-2 rounded">Acceso a plataforma</button>
+</nav>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pb-24"> <!-- Padding bottom for mobile nav -->
+<!-- Hero Section -->
+<section class="px-margin-mobile py-8 bg-surface-alt border-b border-outline-variant">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-navy-deep mb-2">Servicios Técnicos Portuarios</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Soluciones logísticas integrales para la industria marítima con altos estándares de seguridad y eficiencia.</p>
+</section>
+<!-- Services List -->
+<section class="px-margin-mobile py-8 space-y-4">
+<!-- Service Item: Almacenaje -->
+<div class="bg-surface border border-outline-variant rounded flex flex-col overflow-hidden">
+<div class="h-40 bg-surface-container-high relative">
+<img class="object-cover w-full h-full" data-alt="A wide angle photograph of a vast, meticulously organized port warehouse. Stacks of shipping containers are visible in the background, bathed in bright, even industrial lighting. The aesthetic is corporate and modern, emphasizing scale, reliability, and precision. Deep navy blues and stark whites dominate the color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp4v4DkqEysxQ7F1nmOjtQBHZ5lwjnVbODt1NvXGAt4BCqw-MuXdYpJJoHyozbSzTez4dftB21n_SZkasp6jCmWd0ZF_fHBHji1CdWdwalgjv-lgvxFTENerrFR0RPsqZB89xJMogJCXV44QCArVKgV-7ZWTlr_K1QkcRdUQe7yjt-nDNbf-uolY3QAMW7-DdvZJATNjSB-AX5EyOw9qcZ0ldjtAHOg0OgWJXGug6GtF2E_-lapFQ"/>
+<div class="absolute top-2 right-2 bg-surface text-primary p-1 rounded-sm border border-outline-variant shadow-sm">
+<span class="material-symbols-outlined text-sm">inventory_2</span>
+</div>
+</div>
+<div class="p-4">
+<h2 class="font-headline-md text-headline-md text-primary mb-2 border-b border-surface-variant pb-2">Almacenaje</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Gestión de inventarios y custodia de carga en recintos con seguridad 24/7 y control climático avanzado.</p>
+<button class="w-full border border-primary text-primary font-label-bold text-label-bold py-3 rounded-DEFAULT uppercase tracking-wider flex items-center justify-center gap-2">
+<span>Ver Detalles Técnicos</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Service Item: Inspección -->
+<div class="bg-surface border border-outline-variant rounded flex flex-col overflow-hidden">
+<div class="h-40 bg-surface-container-high relative">
+<img class="object-cover w-full h-full" data-alt="A close-up photograph of a technician in high-visibility gear inspecting a large industrial valve or container fitting. The lighting is focused and analytical, highlighting the texture of the metal and the precision of the inspection process. The scene conveys rigorous safety standards and technical expertise in a maritime setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANEB4Y6qP0O_w04Eyqo97GfjgeSWGjSKU8kNUbM04tTv-PhIOtjouM9hzyAzMWs3fXpB-NagvA52oBLbNo0VaHoNuC0eSdpqmzGOqz-EUF5u-sRq_MqpZQg8gOzbNPOAkuw6_Y7eXeHMOfK-ORTEmNu2ycDBQshHvjlS1HqoYNPOE7BWwbWPgHWKFAi0fsqJIIwFESreozY9x0QdprdqhHDs13czXBW0dUolBJE2iNodCJVRGnbB4"/>
+<div class="absolute top-2 right-2 bg-surface text-primary p-1 rounded-sm border border-outline-variant shadow-sm">
+<span class="material-symbols-outlined text-sm">fact_check</span>
+</div>
+</div>
+<div class="p-4">
+<h2 class="font-headline-md text-headline-md text-primary mb-2 border-b border-surface-variant pb-2">Inspección</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Evaluación estructural y certificación de contenedores bajo normativas internacionales IICL.</p>
+<button class="w-full border border-primary text-primary font-label-bold text-label-bold py-3 rounded-DEFAULT uppercase tracking-wider flex items-center justify-center gap-2">
+<span>Ver Protocolos</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Service Item: Limpieza -->
+<div class="bg-surface border border-outline-variant rounded flex flex-col overflow-hidden">
+<div class="h-40 bg-surface-container-high relative">
+<img class="object-cover w-full h-full" data-alt="A photograph of an automated high-pressure cleaning system washing an ISO tank container. Water spray catches the bright industrial light, contrasting against the dark navy background of the cleaning facility. The image suggests efficiency, cleanliness, and advanced environmental control systems within a corporate port operation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqB33FmvdZhyhVXABYQLyQOjNZO4gtfno1CY49HeRKbMwmiS1MUyLYUHWdRRZnJ5dvXZVN0V-bcjBs7fzREr1-XDaIkOuoAEDnGg6sMppszsXa_ZSkGyrNNuoYWjRHTDDoDGgpVcXgv03ebRW_UuO0LS_6RRXHBL2t65dHhPT9StQA5FcL7EvoreVgAByzFMMFBsHcPwILQew6MlPe1Zb_S6xgGqvb6dDpqiokwGCRKqEdb2FN3B4"/>
+<div class="absolute top-2 right-2 bg-surface text-primary p-1 rounded-sm border border-outline-variant shadow-sm">
+<span class="material-symbols-outlined text-sm">water_drop</span>
+</div>
+</div>
+<div class="p-4">
+<h2 class="font-headline-md text-headline-md text-primary mb-2 border-b border-surface-variant pb-2">Limpieza</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Lavado industrial y descontaminación especializada para carga general e IMO, con tratamiento de riles.</p>
+<button class="w-full border border-primary text-primary font-label-bold text-label-bold py-3 rounded-DEFAULT uppercase tracking-wider flex items-center justify-center gap-2">
+<span>Ver Fichas Técnicas</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Service Item: Reparación -->
+<div class="bg-surface border border-outline-variant rounded flex flex-col overflow-hidden">
+<div class="h-40 bg-surface-container-high relative">
+<img class="object-cover w-full h-full" data-alt="A dynamic photograph of a welder repairing a thick steel beam on a shipping container. Sparks fly against a dim, industrial background. The focus is sharp on the structural repair, emphasizing solid foundations, heavy-duty capability, and professional technical work in a maritime logistics depot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8YdjMbpeclfobN45GoWFXnk-KvtYJH1YmFlEN8dRzQrtuPxahEu1Q5wu6CPW7zDMDumrgGfp4-EWcfRQa6rCtXSQ0CkeVcmKRNHENNx9gmkEDhJm21agy2ssOQRnOAhBTVmfmHrZTEUF7QyYZCw9g62JdQ72hFu48uqBtFa2QyoiRT4uhOWQ17Qu12sexz5uZY70723L5yxXtZhwd7bKoU8ujWmtip20TfhmJqdILdLsZxweodUw"/>
+<div class="absolute top-2 right-2 bg-surface text-primary p-1 rounded-sm border border-outline-variant shadow-sm">
+<span class="material-symbols-outlined text-sm">build</span>
+</div>
+</div>
+<div class="p-4">
+<h2 class="font-headline-md text-headline-md text-primary mb-2 border-b border-surface-variant pb-2">Reparación</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Mantenimiento correctivo y preventivo de unidades, estructural y de maquinaria (Reefer).</p>
+<button class="w-full border border-primary text-primary font-label-bold text-label-bold py-3 rounded-DEFAULT uppercase tracking-wider flex items-center justify-center gap-2">
+<span>Solicitar Cotización</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-margin-mobile py-8 bg-navy-deep text-on-primary mt-8">
+<h3 class="font-headline-md text-headline-md text-safety-yellow mb-2">¿Requiere soluciones específicas?</h3>
+<p class="font-body-md text-body-md text-surface-variant mb-6">Nuestro equipo técnico está preparado para evaluar sus requerimientos logísticos particulares.</p>
+<button class="w-full bg-safety-yellow text-primary-container font-label-bold text-label-bold py-4 rounded-DEFAULT uppercase tracking-widest flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined">support_agent</span>
+<span>Contactar Asesoría Técnica</span>
+</button>
+</section>
+</main>
+<!-- Bottom Navigation (Mobile Only) -->
+<!-- Assuming "Servicios" acts as a primary exploration tab in this context -->
+<nav class="md:hidden fixed bottom-0 w-full bg-surface border-t border-outline-variant shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] z-50 h-16">
+<ul class="flex justify-around items-center h-full">
+<li class="flex-1 flex flex-col items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="font-label-sm text-label-sm mt-1">Inicio</span>
+</li>
+<li class="flex-1 flex flex-col items-center justify-center text-primary font-bold">
+<span class="material-symbols-outlined fill text-2xl">precision_manufacturing</span>
+<span class="font-label-sm text-label-sm mt-1">Servicios</span>
+</li>
+<li class="flex-1 flex flex-col items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-2xl">warehouse</span>
+<span class="font-label-sm text-label-sm mt-1">Depots</span>
+</li>
+<li class="flex-1 flex flex-col items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="font-label-sm text-label-sm mt-1">Perfil</span>
+</li>
+</ul>
+</nav>
+<!-- Footer (Hidden on Mobile due to Bottom Nav, shown on Desktop) -->
+<footer class="hidden md:grid bg-industrial-gray w-full py-16 px-margin-desktop max-w-container-max mx-auto grid-cols-1 md:grid-cols-3 gap-gutter border-t-4 border-safety-yellow">
+<!-- Footer content structured based on JSON -->
+<div>
+<h2 class="font-headline-lg text-headline-lg text-safety-yellow mb-4">CONSERSA</h2>
+<p class="font-body-md text-body-md text-surface-variant">© 2024 CONSERSA. Miembro de Grupo Ultramar. Todos los derechos reservados.</p>
+</div>
+<div>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Aviso Legal</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Política de Privacidad</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Términos de Servicio</a></li>
+</ul>
+</div>
+<div>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Sostenibilidad</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant hover:text-white transition-colors" href="#">Certificaciones</a></li>
+</ul>
+</div>
+</footer>
+</body></html>
