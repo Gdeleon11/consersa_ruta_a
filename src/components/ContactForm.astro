@@ -1,0 +1,374 @@
+---
+---
+
+<div class="contact-form-container" id="contact-form-wrapper">
+  <form id="consersa-contact-form" class="contact-form" novalidate>
+    <!-- Honeypot anti-spam field -->
+    <div style="display: none;" aria-hidden="true">
+      <label for="website_hp">No llenar este campo si eres humano</label>
+      <input type="text" id="website_hp" name="website_hp" tabindex="-1" autocomplete="off" />
+    </div>
+
+    <!-- Form Header -->
+    <div class="form-header">
+      <h3 class="text-headline-md" style="color: var(--color-primary);">Formulario de Contacto</h3>
+      <p class="text-body-md" style="color: var(--color-text-muted);">
+        Complete el siguiente formulario y un representante de CONSERSA le responderá a la brevedad.
+      </p>
+    </div>
+
+    <!-- Error Alert Banner -->
+    <div id="form-error-banner" class="form-banner banner-error" role="alert" style="display: none;">
+      <span>⚠️</span>
+      <div>
+        <strong>Error en el formulario:</strong>
+        <p id="form-error-text">Por favor complete todos los campos obligatorios requeridos.</p>
+      </div>
+    </div>
+
+    <!-- Success Alert Banner -->
+    <div id="form-success-banner" class="form-banner banner-success" role="status" style="display: none;">
+      <span>✅</span>
+      <div>
+        <strong>¡Mensaje Enviado con Éxito!</strong>
+        <p>Gracias por comunicarse con CONSERSA. Su solicitud ha sido recibida en modo demostración y será procesada a la brevedad.</p>
+      </div>
+    </div>
+
+    <!-- Input Grid -->
+    <div class="form-grid">
+      <!-- Nombre Completo -->
+      <div class="form-group">
+        <label for="full_name" class="form-label">
+          Nombre completo <span class="required-star">*</span>
+        </label>
+        <input
+          type="text"
+          id="full_name"
+          name="full_name"
+          class="form-input"
+          placeholder="Ej. Carlos Mendoza"
+          required
+          aria-required="true"
+        />
+        <span class="field-error-msg" id="full_name_error"></span>
+      </div>
+
+      <!-- Empresa -->
+      <div class="form-group">
+        <label for="company_name" class="form-label">
+          Empresa <span class="required-star">*</span>
+        </label>
+        <input
+          type="text"
+          id="company_name"
+          name="company_name"
+          class="form-input"
+          placeholder="Ej. Logística Global S.A."
+          required
+          aria-required="true"
+        />
+        <span class="field-error-msg" id="company_name_error"></span>
+      </div>
+
+      <!-- Correo Electrónico -->
+      <div class="form-group">
+        <label for="email" class="form-label">
+          Correo electrónico <span class="required-star">*</span>
+        </label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          class="form-input"
+          placeholder="Ej. contacto@empresa.com"
+          required
+          aria-required="true"
+        />
+        <span class="field-error-msg" id="email_error"></span>
+      </div>
+
+      <!-- Teléfono -->
+      <div class="form-group">
+        <label for="phone" class="form-label">
+          Teléfono de contacto <span class="required-star">*</span>
+        </label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          class="form-input"
+          placeholder="Ej. +502 5555-1234"
+          required
+          aria-required="true"
+        />
+        <span class="field-error-msg" id="phone_error"></span>
+      </div>
+
+      <!-- Servicio de Interés -->
+      <div class="form-group">
+        <label for="service_interest" class="form-label">Servicio de interés</label>
+        <select id="service_interest" name="service_interest" class="form-select">
+          <option value="Información general">Información general</option>
+          <option value="Almacenaje">Almacenaje de contenedores</option>
+          <option value="Inspección">Inspección IICL / Técnica</option>
+          <option value="Limpieza">Limpieza y reacondicionamiento</option>
+          <option value="Reparación">Reparación estructural y mecánica</option>
+        </select>
+      </div>
+
+      <!-- Ubicación o Depot -->
+      <div class="form-group">
+        <label for="location_preference" class="form-label">Ubicación / Depot</label>
+        <select id="location_preference" name="location_preference" class="form-select">
+          <option value="Puerto Quetzal">Puerto Quetzal (Pacífico)</option>
+          <option value="Santo Tomás de Castilla">Santo Tomás de Castilla (Atlántico)</option>
+          <option value="No estoy seguro">No estoy seguro / Ambos depots</option>
+        </select>
+      </div>
+
+      <!-- Mensaje -->
+      <div class="form-group col-span-full">
+        <label for="message" class="form-label">
+          Mensaje o requerimiento <span class="required-star">*</span>
+        </label>
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          class="form-textarea"
+          placeholder="Describa el tipo de contenedores, volumen estimado o requerimiento específico..."
+          required
+          aria-required="true"
+        ></textarea>
+        <span class="field-error-msg" id="message_error"></span>
+      </div>
+
+      <!-- Aceptación Privacidad -->
+      <div class="form-group col-span-full">
+        <label class="checkbox-label">
+          <input
+            type="checkbox"
+            id="privacy_agree"
+            name="privacy_agree"
+            required
+            aria-required="true"
+          />
+          <span>He leído y acepto la política de tratamiento de datos corporativos de CONSERSA.</span>
+        </label>
+        <span class="field-error-msg" id="privacy_agree_error"></span>
+      </div>
+    </div>
+
+    <!-- Submit Button -->
+    <div class="form-actions">
+      <button type="submit" id="submit-btn" class="btn btn-yellow btn-submit">
+        <span id="btn-text">Enviar consulta a CONSERSA</span>
+        <span id="btn-spinner" class="spinner" style="display: none;"></span>
+      </button>
+    </div>
+  </form>
+</div>
+
+<style>
+  .contact-form-container {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-outline);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+  }
+
+  .form-header {
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--color-outline);
+    padding-bottom: 16px;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .col-span-full {
+    grid-column: 1 / -1;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .form-label {
+    font-family: var(--font-display);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .required-star {
+    color: var(--color-error);
+  }
+
+  .form-input, .form-select, .form-textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--color-outline);
+    border-radius: var(--radius-default);
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    color: var(--color-text-main);
+    background-color: var(--color-background);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .form-input:focus, .form-select:focus, .form-textarea:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(0, 43, 92, 0.15);
+  }
+
+  .form-input.is-invalid, .form-textarea.is-invalid {
+    border-color: var(--color-error);
+  }
+
+  .field-error-msg {
+    font-size: 0.75rem;
+    color: var(--color-error);
+    min-height: 16px;
+  }
+
+  .checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    cursor: pointer;
+  }
+
+  .checkbox-label input[type="checkbox"] {
+    margin-top: 3px;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-primary);
+  }
+
+  .form-actions {
+    margin-top: 24px;
+  }
+
+  .btn-submit {
+    width: 100%;
+    padding: 14px 28px;
+    font-size: 1rem;
+  }
+
+  .form-banner {
+    padding: 16px;
+    border-radius: var(--radius-default);
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-bottom: 24px;
+    font-size: 0.875rem;
+  }
+
+  .banner-error {
+    background-color: #FDF2F2;
+    border: 1px solid var(--color-error);
+    color: var(--color-error);
+  }
+
+  .banner-success {
+    background-color: #F0FDF4;
+    border: 1px solid var(--color-success);
+    color: var(--color-success);
+  }
+
+  .spinner {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 50%;
+    border-top-color: var(--color-navy-deep);
+    animation: spin 0.8s linear infinite;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+
+  @media (max-width: 640px) {
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+    .contact-form-container {
+      padding: 24px;
+    }
+  }
+</style>
+
+<script>
+  const form = document.getElementById('consersa-contact-form') as HTMLFormElement | null;
+  const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement | null;
+  const btnText = document.getElementById('btn-text');
+  const btnSpinner = document.getElementById('btn-spinner');
+  const errorBanner = document.getElementById('form-error-banner');
+  const successBanner = document.getElementById('form-success-banner');
+
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      // Check honeypot
+      const hpField = (form.querySelector('#website_hp') as HTMLInputElement)?.value;
+      if (hpField) {
+        // Silent block for bot
+        return;
+      }
+
+      // Reset banners & field errors
+      if (errorBanner) errorBanner.style.display = 'none';
+      if (successBanner) successBanner.style.display = 'none';
+
+      let isValid = true;
+      const requiredInputs = form.querySelectorAll('[required]') as NodeListOf<HTMLInputElement | HTMLTextAreaElement>;
+
+      requiredInputs.forEach((input) => {
+        const errorSpan = document.getElementById(`${input.id}_error`);
+        if (!input.value.trim() || (input.type === 'checkbox' && !(input as HTMLInputElement).checked)) {
+          isValid = false;
+          input.classList.add('is-invalid');
+          if (errorSpan) errorSpan.textContent = 'Este campo es obligatorio.';
+        } else {
+          input.classList.remove('is-invalid');
+          if (errorSpan) errorSpan.textContent = '';
+        }
+      });
+
+      if (!isValid) {
+        if (errorBanner) errorBanner.style.display = 'flex';
+        return;
+      }
+
+      // Simulate loading state
+      if (submitBtn) submitBtn.disabled = true;
+      if (btnText) btnText.textContent = 'Procesando mensaje...';
+      if (btnSpinner) btnSpinner.style.display = 'inline-block';
+
+      setTimeout(() => {
+        if (submitBtn) submitBtn.disabled = false;
+        if (btnText) btnText.textContent = 'Enviar consulta a CONSERSA';
+        if (btnSpinner) btnSpinner.style.display = 'none';
+
+        if (successBanner) successBanner.style.display = 'flex';
+        form.reset();
+      }, 1200);
+    });
+  }
+</script>

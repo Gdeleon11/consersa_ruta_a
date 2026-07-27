@@ -1,0 +1,62 @@
+---
+interface Props {
+  name: string;
+  description: string;
+  image: string;
+  location: string;
+  specs?: string[];
+}
+
+const { name, description, image, location, specs = [] } = Astro.props;
+---
+
+<div class="depot-card">
+  <div class="depot-image-wrapper">
+    <img src={image} alt={`Instalaciones de ${name}`} loading="lazy" width="600" height="300" />
+    <span class="depot-badge">{location}</span>
+  </div>
+  <div class="depot-content">
+    <h3 class="text-headline-md">{name}</h3>
+    <p class="text-body-md" style="color: var(--color-text-muted);">{description}</p>
+    {specs.length > 0 && (
+      <ul class="depot-specs">
+        {specs.map(spec => <li>✓ {spec}</li>)}
+      </ul>
+    )}
+    <div style="margin-top: 8px;">
+      <a href="/contacto" class="btn btn-primary" style="width: 100%;">
+        Consultar sobre {name}
+      </a>
+    </div>
+  </div>
+</div>
+
+<style>
+  .depot-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background-color: var(--color-navy-deep);
+    color: var(--color-safety-yellow);
+    padding: 4px 12px;
+    border-radius: var(--radius-default);
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .depot-specs {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.875rem;
+    color: var(--color-text-main);
+    background-color: var(--color-surface-alt);
+    padding: 12px 16px;
+    border-radius: var(--radius-default);
+    border-left: 3px solid var(--color-primary);
+  }
+</style>

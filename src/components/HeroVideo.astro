@@ -1,0 +1,172 @@
+---
+interface Props {
+  title?: string;
+  subtitle?: string;
+  institutionalText?: string;
+  poster?: string;
+  videoSrc?: string;
+}
+
+const {
+  title = "Soluciones integrales para la gestión de contenedores",
+  subtitle = "Almacenaje, inspección, limpieza y reparación en Puerto Quetzal y Santo Tomás de Castilla.",
+  institutionalText = "Desde 2004, CONSERSA brinda servicios dentro de la cadena logística de contenedores, con operación en Puerto Quetzal y Santo Tomás de Castilla.",
+  poster = "/video/consersa-port-hero-poster.jpg",
+  videoSrc = "/video/consersa-port-hero.mp4"
+} = Astro.props;
+---
+
+<section class="hero-video-section">
+  <!-- Video Background Container -->
+  <div class="hero-media-wrapper">
+    <video
+      id="hero-bg-video"
+      class="hero-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      poster={poster}
+    >
+      <source src={videoSrc} type="video/mp4" />
+      Tu navegador no soporta el elemento de video HTML5.
+    </video>
+    <!-- Overlay for high contrast legibility -->
+    <div class="hero-overlay"></div>
+  </div>
+
+  <!-- Hero Content -->
+  <div class="container-max hero-content-wrapper">
+    <div class="hero-content">
+      <span class="hero-badge">Operaciones Logísticas en Guatemala</span>
+      <h1 class="hero-title">{title}</h1>
+      <p class="hero-subtitle">{subtitle}</p>
+      <p class="hero-institutional">{institutionalText}</p>
+      <div class="hero-actions">
+        <a href="/servicios" class="btn btn-yellow">Conocer nuestros servicios</a>
+        <a href="/contacto" class="btn btn-outline-light">Contactar a CONSERSA</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero-video-section {
+    position: relative;
+    width: 100%;
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    background-color: var(--color-navy-deep);
+    color: var(--color-text-inverse);
+    overflow: hidden;
+  }
+
+  .hero-media-wrapper {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+  }
+
+  .hero-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgba(0, 26, 53, 0.92) 0%,
+      rgba(0, 26, 53, 0.75) 60%,
+      rgba(0, 26, 53, 0.4) 100%
+    );
+  }
+
+  .hero-content-wrapper {
+    position: relative;
+    z-index: 10;
+    padding-top: 96px;
+    padding-bottom: 96px;
+  }
+
+  .hero-content {
+    max-width: 720px;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background-color: rgba(255, 215, 0, 0.15);
+    color: var(--color-safety-yellow);
+    border: 1px solid var(--color-safety-yellow);
+    padding: 6px 14px;
+    border-radius: var(--radius-default);
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    color: var(--color-text-inverse);
+    margin-bottom: 16px;
+    font-size: clamp(2.25rem, 5vw, 3.25rem);
+    line-height: 1.15;
+  }
+
+  .hero-subtitle {
+    font-family: var(--font-body);
+    font-size: clamp(1.125rem, 2vw, 1.25rem);
+    color: var(--color-text-inverse-muted);
+    margin-bottom: 12px;
+    line-height: 1.5;
+  }
+
+  .hero-institutional {
+    font-size: 0.9375rem;
+    color: var(--color-surface-container-high);
+    margin-bottom: 32px;
+    opacity: 0.9;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  @media (max-width: 600px) {
+    .hero-video-section {
+      min-height: 500px;
+    }
+    .hero-content-wrapper {
+      padding-top: 64px;
+      padding-bottom: 64px;
+    }
+    .hero-actions {
+      flex-direction: column;
+    }
+    .hero-actions .btn {
+      width: 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-video {
+      display: none;
+    }
+    .hero-media-wrapper {
+      background-image: url('/video/consersa-port-hero-poster.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+  }
+</style>

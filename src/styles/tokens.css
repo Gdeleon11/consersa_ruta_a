@@ -1,0 +1,43 @@
+/* Maritime Industrial Standard - Design Tokens */
+:root {
+  /* Colors */
+  --color-navy-deep: #001A35;
+  --color-primary: #002B5C;
+  --color-primary-dark: #001736;
+  --color-safety-yellow: #FFD700;
+  --color-safety-yellow-hover: #FFDD00;
+  --color-industrial-gray: #212529;
+  --color-background: #F8F9FA;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #EDF0F2;
+  --color-surface-container-low: #F3F4F5;
+  --color-surface-container-high: #E7E8E9;
+  --color-text-main: #191C1D;
+  --color-text-muted: #43474F;
+  --color-text-inverse: #FFFFFF;
+  --color-text-inverse-muted: #E1E3E4;
+  --color-outline: #DEE2E6;
+  --color-outline-dark: #747780;
+  --color-error: #BA1A1A;
+  --color-success: #1E7E34;
+
+  /* Typography */
+  --font-display: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1280px;
+  --spacing-unit: 8px;
+  --gutter-desktop: 24px;
+  --gutter-mobile: 16px;
+
+  /* Border Radius */
+  --radius-sm: 2px;
+  --radius-default: 4px;
+  --radius-lg: 8px;
+
+  /* Shadows (minimal & tight per standard) */
+  --shadow-subtle: 0 1px 3px rgba(0, 26, 53, 0.08);
+  --shadow-active: 0 4px 12px rgba(0, 26, 53, 0.12);
+  --shadow-card-action: 4px 4px 0px #002B5C;
+}

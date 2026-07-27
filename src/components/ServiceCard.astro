@@ -1,0 +1,57 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  icon: string;
+  image?: string;
+  href?: string;
+}
+
+const { title, description, icon, image, href = '/servicios' } = Astro.props;
+---
+
+<div class="service-card">
+  {image && (
+    <div class="service-image-wrapper">
+      <img src={image} alt={title} loading="lazy" width="400" height="220" />
+    </div>
+  )}
+  <div class="service-card-header">
+    <h3 class="text-headline-md" style="color: var(--color-primary);">{title}</h3>
+    <span class="service-icon" aria-hidden="true">{icon}</span>
+  </div>
+  <p class="text-body-md" style="color: var(--color-text-muted); flex-grow: 1;">
+    {description}
+  </p>
+  <div style="margin-top: 24px;">
+    <a href={href} class="btn btn-outline-navy" style="width: 100%; font-size: 0.8125rem;">
+      Ver detalle de servicio
+    </a>
+  </div>
+</div>
+
+<style>
+  .service-image-wrapper {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 20px;
+    border-radius: var(--radius-default);
+    overflow: hidden;
+    background-color: var(--color-surface-alt);
+  }
+
+  .service-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .service-card:hover .service-image-wrapper img {
+    transform: scale(1.03);
+  }
+
+  .service-icon {
+    font-size: 1.75rem;
+  }
+</style>
