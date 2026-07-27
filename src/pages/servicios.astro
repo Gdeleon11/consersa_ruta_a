@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+
+const servicesList = [
+  {
+    title: 'Almacenaje',
+    icon: '📦',
+    description: 'Soluciones de almacenaje para apoyar la gestión y resguardo de contenedores dentro de la operación logística.',
+    image: '/images/stitch-placeholder/servicio-almacenaje.jpg',
+    features: [
+      'Resguardo en depósitos autorizados',
+      'Atención en Puerto Quetzal y Santo Tomás de Castilla',
+      'Manejo ordenado y control de inventarios'
+    ]
+  },
+  {
+    title: 'Inspección',
+    icon: '🔍',
+    description: 'Revisión de las condiciones del contenedor para identificar su estado y las necesidades de atención.',
+    image: '/images/stitch-placeholder/servicio-inspeccion.jpg',
+    features: [
+      'Evaluación de condición estructural y piso',
+      'Identificación de daños antes de asignación',
+      'Reporte de estado de las unidades'
+    ]
+  },
+  {
+    title: 'Limpieza',
+    icon: '🧼',
+    description: 'Procesos de limpieza y acondicionamiento para preparar los contenedores de acuerdo con los requerimientos de cada operación.',
+    image: '/images/stitch-placeholder/servicio-limpieza.jpg',
+    features: [
+      'Remoción de residuos y suciedad general',
+      'Lavado y secado industrial especializado',
+      'Acondicionamiento para re-uso'
+    ]
+  },
+  {
+    title: 'Reparación',
+    icon: '🛠️',
+    description: 'Servicios de mantenimiento y reparación orientados a conservar los contenedores en condiciones adecuadas de operación.',
+    image: '/images/stitch-placeholder/servicio-reparacion.jpg',
+    features: [
+      'Corrección de daños en paneles y estructura',
+      'Reparación de puertas y mecanismos de cierre',
+      'Mantenimiento correctivo para conservación'
+    ]
+  }
+];
+---
+
+<BaseLayout
+  title="Servicios | CONSERSA"
+  description="Servicios de almacenaje, inspección, limpieza y reparación de contenedores marítimos en Guatemala."
+>
+  <!-- Page Banner -->
+  <section class="section-padding" style="background-color: var(--color-navy-deep); color: var(--color-text-inverse);">
+    <div class="container-max">
+      <div style="max-width: 760px;">
+        <span style="font-family: var(--font-display); font-size: 0.75rem; font-weight: 600; color: var(--color-safety-yellow); letter-spacing: 0.08em; text-transform: uppercase;">
+          Portafolio de Soluciones
+        </span>
+        <h1 class="text-display-lg" style="color: var(--color-text-inverse); margin-top: 8px; margin-bottom: 16px;">
+          Nuestros Servicios
+        </h1>
+        <p class="text-body-lg" style="color: var(--color-text-inverse-muted);">
+          Ofrecemos un catálogo integral de servicios para mantener la disponibilidad, integridad y funcionalidad de los contenedores en el flujo marítimo de Guatemala.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Detail Blocks -->
+  <section class="section-padding" style="background-color: var(--color-surface);">
+    <div class="container-max">
+      <div style="display: flex; flex-direction: column; gap: 64px;">
+        {servicesList.map((service, index) => {
+          const isEven = index % 2 === 0;
+          return (
+            <div
+              style={`display: grid; grid-template-columns: ${isEven ? '1fr 1.1fr' : '1.1fr 1fr'}; gap: 48px; align-items: center; background-color: var(--color-surface); border: 1px solid var(--color-outline); padding: 36px; border-radius: var(--radius-lg);`}
+              class="service-detail-grid"
+            >
+              {isEven && (
+                <div style="border-radius: var(--radius-default); overflow: hidden;">
+                  <img src={service.image} alt={service.title} width="600" height="350" loading="lazy" style="width: 100%; height: 320px; object-fit: cover;" />
+                </div>
+              )}
+
+              <div>
+                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+                  <span style="font-size: 2rem;">{service.icon}</span>
+                  <h2 class="text-headline-lg" style="color: var(--color-primary);">{service.title}</h2>
+                </div>
+                <p class="text-body-lg" style="color: var(--color-text-muted); margin-bottom: 24px;">
+                  {service.description}
+                </p>
+
+                <h3 class="text-headline-sm" style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-primary); margin-bottom: 12px;">
+                  Alcance del servicio:
+                </h3>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 28px;">
+                  {service.features.map(feat => (
+                    <li style="font-size: 0.9375rem; color: var(--color-text-main); display: flex; align-items: center; gap: 8px;">
+                      <span style="color: var(--color-primary); font-weight: bold;">✓</span> {feat}
+                    </li>
+                  ))}
+                </ul>
+
+                <a href="/contacto" class="btn btn-primary">
+                  Solicitar cotización de {service.title}
+                </a>
+              </div>
+
+              {!isEven && (
+                <div style="border-radius: var(--radius-default); overflow: hidden;">
+                  <img src={service.image} alt={service.title} width="600" height="350" loading="lazy" style="width: 100%; height: 320px; object-fit: cover;" />
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  @media (max-width: 900px) {
+    .service-detail-grid {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>

@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactForm from '../components/ContactForm.astro';
+---
+
+<BaseLayout
+  title="Contacto | CONSERSA"
+  description="Póngase en contacto con CONSERSA para consultas sobre servicios de almacenaje, inspección, limpieza y reparación de contenedores."
+>
+  <!-- Page Banner -->
+  <section class="section-padding" style="background-color: var(--color-navy-deep); color: var(--color-text-inverse);">
+    <div class="container-max">
+      <div style="max-width: 760px;">
+        <span style="font-family: var(--font-display); font-size: 0.75rem; font-weight: 600; color: var(--color-safety-yellow); letter-spacing: 0.08em; text-transform: uppercase;">
+          Atención al Cliente
+        </span>
+        <h1 class="text-display-lg" style="color: var(--color-text-inverse); margin-top: 8px; margin-bottom: 16px;">
+          Contactar a CONSERSA
+        </h1>
+        <p class="text-body-lg" style="color: var(--color-text-inverse-muted);">
+          Estamos listos para atender sus requerimientos de resguardo y mantenimiento de contenedores en Guatemala.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Contact Section -->
+  <section class="section-padding" style="background-color: var(--color-surface-alt);">
+    <div class="container-max">
+      <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px;" class="contacto-page-grid">
+        <!-- Contact Info Side -->
+        <div>
+          <h2 class="text-headline-lg" style="margin-bottom: 16px; color: var(--color-primary);">
+            Información Institucional
+          </h2>
+          <p class="text-body-md" style="color: var(--color-text-muted); margin-bottom: 32px;">
+            Envíenos sus consultas o solicitudes de cotización. Nuestro equipo operativo se pondrá en contacto con usted a la brevedad.
+          </p>
+
+          <div style="display: flex; flex-direction: column; gap: 24px;">
+            <div style="background-color: var(--color-surface); border: 1px solid var(--color-outline); padding: 24px; border-radius: var(--radius-lg); display: flex; gap: 16px; align-items: flex-start;">
+              <span style="font-size: 1.75rem; color: var(--color-primary);" aria-hidden="true">✉️</span>
+              <div>
+                <h3 class="text-headline-sm" style="color: var(--color-primary); margin-bottom: 4px;">Correo Electrónico</h3>
+                <p class="text-body-md" style="color: var(--color-text-main);">info@consersa.com</p>
+              </div>
+            </div>
+
+            <div style="background-color: var(--color-surface); border: 1px solid var(--color-outline); padding: 24px; border-radius: var(--radius-lg); display: flex; gap: 16px; align-items: flex-start;">
+              <span style="font-size: 1.75rem; color: var(--color-primary);" aria-hidden="true">📞</span>
+              <div>
+                <h3 class="text-headline-sm" style="color: var(--color-primary); margin-bottom: 4px;">Atención Telefónica</h3>
+                <p class="text-body-md" style="color: var(--color-text-main);">+502 7828-0000</p>
+              </div>
+            </div>
+
+            <div style="background-color: var(--color-surface); border: 1px solid var(--color-outline); padding: 24px; border-radius: var(--radius-lg); display: flex; gap: 16px; align-items: flex-start;">
+              <span style="font-size: 1.75rem; color: var(--color-primary);" aria-hidden="true">📍</span>
+              <div>
+                <h3 class="text-headline-sm" style="color: var(--color-primary); margin-bottom: 4px;">Operaciones en Guatemala</h3>
+                <p class="text-body-md" style="color: var(--color-text-muted);">
+                  - Depot Puerto Quetzal, Escuintla<br />
+                  - Depot Santo Tomás de Castilla, Izabal
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Side -->
+        <div>
+          <ContactForm />
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  @media (max-width: 900px) {
+    .contacto-page-grid {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>

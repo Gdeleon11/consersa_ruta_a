@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DepotCard from '../components/DepotCard.astro';
+
+const depotsList = [
+  {
+    name: 'Depot Puerto Quetzal',
+    location: 'Litoral del Pacífico',
+    description: 'Instalaciones estratégicas diseñadas para responder al flujo intensivo de contenedores en el litoral del Pacífico de Guatemala.',
+    image: '/images/stitch-placeholder/depot-quetzal.jpg',
+    specs: [
+      'Almacenaje de unidades vacías y operativas',
+      'Patio de inspección y maniobras',
+      'Áreas dedicadas para lavado y reparación'
+    ]
+  },
+  {
+    name: 'Depot Santo Tomás de Castilla',
+    location: 'Litoral del Atlántico',
+    description: 'Nuestra puerta al Atlántico, ofreciendo capacidad de resguardo y acondicionamiento con rápida accesibilidad al puerto.',
+    image: '/images/stitch-placeholder/depot-santo-tomas.jpg',
+    specs: [
+      'Resguardo con control de acceso',
+      'Servicios de inspección técnica',
+      'Mantenimiento e integridad estructural'
+    ]
+  }
+];
+---
+
+<BaseLayout
+  title="Depots | CONSERSA"
+  description="Conozca las instalaciones de CONSERSA en Puerto Quetzal y Santo Tomás de Castilla para el resguardo y mantenimiento de contenedores."
+>
+  <!-- Page Banner -->
+  <section class="section-padding" style="background-color: var(--color-navy-deep); color: var(--color-text-inverse);">
+    <div class="container-max">
+      <div style="max-width: 760px;">
+        <span style="font-family: var(--font-display); font-size: 0.75rem; font-weight: 600; color: var(--color-safety-yellow); letter-spacing: 0.08em; text-transform: uppercase;">
+          Infraestructura Portuaria
+        </span>
+        <h1 class="text-display-lg" style="color: var(--color-text-inverse); margin-top: 8px; margin-bottom: 16px;">
+          Nuestros Depots
+        </h1>
+        <p class="text-body-lg" style="color: var(--color-text-inverse-muted);">
+          Ubicaciones clave en los dos principales puertos de Guatemala para respaldar sus operaciones logísticas en el Atlántico y el Pacífico.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depots Grid -->
+  <section class="section-padding" style="background-color: var(--color-surface);">
+    <div class="container-max">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;" class="depots-page-grid">
+        {depotsList.map(depot => (
+          <DepotCard
+            name={depot.name}
+            location={depot.location}
+            description={depot.description}
+            image={depot.image}
+            specs={depot.specs}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Placeholder Block -->
+  <section class="section-padding" style="background-color: var(--color-surface-alt);">
+    <div class="container-max">
+      <div class="section-header section-title-bordered">
+        <h2 class="text-headline-lg">Ubicación y Cobertura</h2>
+        <p class="text-body-lg" style="color: var(--color-text-muted); margin-top: 8px;">
+          Mapa conceptual de la presencia operativa de CONSERSA en Guatemala.
+        </p>
+      </div>
+
+      <div style="background-color: var(--color-surface); border: 1px solid var(--color-outline); border-radius: var(--radius-lg); height: 400px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 32px;">
+        <span style="font-size: 3.5rem; margin-bottom: 16px;" aria-hidden="true">🗺️</span>
+        <h3 class="text-headline-md" style="color: var(--color-primary); margin-bottom: 8px;">
+          Mapa de Ubicaciones de Depots
+        </h3>
+        <p class="text-body-md" style="color: var(--color-text-muted); max-width: 480px;">
+          Operación permanente en Puerto Quetzal (Pacífico) y Santo Tomás de Castilla (Atlántico).
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  @media (max-width: 900px) {
+    .depots-page-grid {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>
