@@ -9,11 +9,16 @@
       <input type="text" id="website_hp" name="website_hp" tabindex="-1" autocomplete="off" />
     </div>
 
-    <!-- Form Header -->
+    <!-- Form Header with Demo Badge -->
     <div class="form-header">
-      <h3 class="text-headline-md" style="color: var(--color-primary);">Formulario de Contacto</h3>
-      <p class="text-body-md" style="color: var(--color-text-muted);">
-        Complete el siguiente formulario y un representante de CONSERSA le responderá a la brevedad.
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <h3 class="text-headline-md" style="color: var(--color-primary);">Formulario de Contacto</h3>
+        <span style="font-family: var(--font-display); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; color: var(--color-primary); background-color: var(--color-surface-alt); padding: 4px 10px; border-radius: var(--radius-default); border: 1px solid var(--color-outline);">
+          Formulario demostrativo
+        </span>
+      </div>
+      <p class="text-body-md" style="color: var(--color-text-muted); margin-top: 8px;">
+        Complete los campos para generar una consulta de demostración.
       </p>
     </div>
 
@@ -26,12 +31,15 @@
       </div>
     </div>
 
-    <!-- Success Alert Banner -->
-    <div id="form-success-banner" class="form-banner banner-success" role="status" style="display: none;">
-      <span>✅</span>
+    <!-- Demo Banner Response -->
+    <div id="form-success-banner" class="form-banner banner-demo" role="status" style="display: none;">
       <div>
-        <strong>¡Mensaje Enviado con Éxito!</strong>
-        <p>Gracias por comunicarse con CONSERSA. Su solicitud ha sido recibida en modo demostración y será procesada a la brevedad.</p>
+        <strong style="color: var(--color-primary); display: block; margin-bottom: 4px;">Demostración de Formulario</strong>
+        <p style="margin-bottom: 12px;">Esta es una demostración del formulario. La información no fue enviada.</p>
+        <a href="mailto:info@consersa-gua.com" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8125rem;">
+          Enviar consulta por correo
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
       </div>
     </div>
 
@@ -98,7 +106,7 @@
           id="phone"
           name="phone"
           class="form-input"
-          placeholder="Ej. +502 5555-1234"
+          placeholder="Ej. +502 2302-7600"
           required
           aria-required="true"
         />
@@ -110,10 +118,10 @@
         <label for="service_interest" class="form-label">Servicio de interés</label>
         <select id="service_interest" name="service_interest" class="form-select">
           <option value="Información general">Información general</option>
-          <option value="Almacenaje">Almacenaje de contenedores</option>
-          <option value="Inspección">Inspección IICL / Técnica</option>
-          <option value="Limpieza">Limpieza y reacondicionamiento</option>
-          <option value="Reparación">Reparación estructural y mecánica</option>
+          <option value="Almacenaje">Almacenaje</option>
+          <option value="Inspección">Inspección</option>
+          <option value="Limpieza">Limpieza</option>
+          <option value="Reparación">Reparación</option>
         </select>
       </div>
 
@@ -122,8 +130,8 @@
         <label for="location_preference" class="form-label">Ubicación / Depot</label>
         <select id="location_preference" name="location_preference" class="form-select">
           <option value="Puerto Quetzal">Puerto Quetzal (Pacífico)</option>
-          <option value="Santo Tomás de Castilla">Santo Tomás de Castilla (Atlántico)</option>
-          <option value="No estoy seguro">No estoy seguro / Ambos depots</option>
+          <option value="Santo Tomás de Castilla">Santo Tomás de Castilla (Caribe / Atlántico)</option>
+          <option value="No estoy seguro">Ambos depots / Consulta general</option>
         </select>
       </div>
 
@@ -137,35 +145,23 @@
           name="message"
           rows="4"
           class="form-textarea"
-          placeholder="Describa el tipo de contenedores, volumen estimado o requerimiento específico..."
+          placeholder="Escriba su consulta o requerimiento..."
           required
           aria-required="true"
         ></textarea>
         <span class="field-error-msg" id="message_error"></span>
       </div>
-
-      <!-- Aceptación Privacidad -->
-      <div class="form-group col-span-full">
-        <label class="checkbox-label">
-          <input
-            type="checkbox"
-            id="privacy_agree"
-            name="privacy_agree"
-            required
-            aria-required="true"
-          />
-          <span>He leído y acepto la política de tratamiento de datos corporativos de CONSERSA.</span>
-        </label>
-        <span class="field-error-msg" id="privacy_agree_error"></span>
-      </div>
     </div>
 
-    <!-- Submit Button -->
-    <div class="form-actions">
+    <!-- Submit Button & Email Alternative -->
+    <div class="form-actions" style="display: flex; flex-direction: column; gap: 12px;">
       <button type="submit" id="submit-btn" class="btn btn-yellow btn-submit">
-        <span id="btn-text">Enviar consulta a CONSERSA</span>
+        <span id="btn-text">Probar demostración de envío</span>
         <span id="btn-spinner" class="spinner" style="display: none;"></span>
       </button>
+      <a href="mailto:info@consersa-gua.com" class="btn btn-outline-navy" style="width: 100%; justify-content: center;">
+        Enviar consulta directa por correo (info@consersa-gua.com)
+      </a>
     </div>
   </form>
 </div>
@@ -241,22 +237,6 @@
     min-height: 16px;
   }
 
-  .checkbox-label {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    font-size: 0.875rem;
-    color: var(--color-text-muted);
-    cursor: pointer;
-  }
-
-  .checkbox-label input[type="checkbox"] {
-    margin-top: 3px;
-    width: 18px;
-    height: 18px;
-    accent-color: var(--color-primary);
-  }
-
   .form-actions {
     margin-top: 24px;
   }
@@ -270,9 +250,6 @@
   .form-banner {
     padding: 16px;
     border-radius: var(--radius-default);
-    display: flex;
-    gap: 12px;
-    align-items: flex-start;
     margin-bottom: 24px;
     font-size: 0.875rem;
   }
@@ -281,12 +258,15 @@
     background-color: #FDF2F2;
     border: 1px solid var(--color-error);
     color: var(--color-error);
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
   }
 
-  .banner-success {
-    background-color: #F0FDF4;
-    border: 1px solid var(--color-success);
-    color: var(--color-success);
+  .banner-demo {
+    background-color: var(--color-surface-alt);
+    border: 1px solid var(--color-primary);
+    color: var(--color-text-main);
   }
 
   .spinner {
@@ -328,7 +308,6 @@
       // Check honeypot
       const hpField = (form.querySelector('#website_hp') as HTMLInputElement)?.value;
       if (hpField) {
-        // Silent block for bot
         return;
       }
 
@@ -341,7 +320,7 @@
 
       requiredInputs.forEach((input) => {
         const errorSpan = document.getElementById(`${input.id}_error`);
-        if (!input.value.trim() || (input.type === 'checkbox' && !(input as HTMLInputElement).checked)) {
+        if (!input.value.trim()) {
           isValid = false;
           input.classList.add('is-invalid');
           if (errorSpan) errorSpan.textContent = 'Este campo es obligatorio.';
@@ -358,17 +337,17 @@
 
       // Simulate loading state
       if (submitBtn) submitBtn.disabled = true;
-      if (btnText) btnText.textContent = 'Procesando mensaje...';
+      if (btnText) btnText.textContent = 'Procesando demostración...';
       if (btnSpinner) btnSpinner.style.display = 'inline-block';
 
       setTimeout(() => {
         if (submitBtn) submitBtn.disabled = false;
-        if (btnText) btnText.textContent = 'Enviar consulta a CONSERSA';
+        if (btnText) btnText.textContent = 'Probar demostración de envío';
         if (btnSpinner) btnSpinner.style.display = 'none';
 
-        if (successBanner) successBanner.style.display = 'flex';
+        if (successBanner) successBanner.style.display = 'block';
         form.reset();
-      }, 1200);
+      }, 1000);
     });
   }
 </script>

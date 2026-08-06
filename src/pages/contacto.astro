@@ -34,12 +34,14 @@ import ContactForm from '../components/ContactForm.astro';
             Información Institucional
           </h2>
           <p class="text-body-md" style="color: var(--color-text-muted); margin-bottom: 32px;">
-            Envíenos sus consultas o solicitudes de cotización. Nuestro equipo operativo se pondrá en contacto con usted a la brevedad.
+            Envíenos sus consultas o solicitudes de cotización. Nuestro equipo operativo responderá a sus requerimientos a la brevedad.
           </p>
 
           <div style="display: flex; flex-direction: column; gap: 24px;">
             <div style="background-color: var(--color-surface); border: 1px solid var(--color-outline); padding: 24px; border-radius: var(--radius-lg); display: flex; gap: 16px; align-items: flex-start;">
-              <span style="font-size: 1.75rem; color: var(--color-primary);" aria-hidden="true">✉️</span>
+              <div style="width: 44px; height: 44px; border-radius: var(--radius-default); background-color: var(--color-surface-alt); border: 1px solid var(--color-outline); color: var(--color-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
               <div>
                 <h3 class="text-headline-sm" style="color: var(--color-primary); margin-bottom: 4px;">Correo Electrónico</h3>
                 <p class="text-body-md">
@@ -49,22 +51,26 @@ import ContactForm from '../components/ContactForm.astro';
             </div>
 
             <div style="background-color: var(--color-surface); border: 1px solid var(--color-outline); padding: 24px; border-radius: var(--radius-lg); display: flex; gap: 16px; align-items: flex-start;">
-              <span style="font-size: 1.75rem; color: var(--color-primary);" aria-hidden="true">📞</span>
+              <div style="width: 44px; height: 44px; border-radius: var(--radius-default); background-color: var(--color-surface-alt); border: 1px solid var(--color-outline); color: var(--color-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
               <div>
-                <h3 class="text-headline-sm" style="color: var(--color-primary); margin-bottom: 4px;">Atención Telefónica</h3>
+                <h3 class="text-headline-sm" style="color: var(--color-primary); margin-bottom: 4px;">Teléfono / PBX</h3>
                 <p class="text-body-md" style="color: var(--color-text-main);">
-                  <a href="tel:+50223027600" style="color: var(--color-text-main); text-decoration: none;">PBX: 2302-7600 (+502 2302-7600)</a>
+                  <a href="tel:+50223027600" style="color: var(--color-text-main); text-decoration: none;">+502 2302-7600</a>
                 </p>
               </div>
             </div>
 
             <div style="background-color: var(--color-surface); border: 1px solid var(--color-outline); padding: 24px; border-radius: var(--radius-lg); display: flex; gap: 16px; align-items: flex-start;">
-              <span style="font-size: 1.75rem; color: var(--color-primary);" aria-hidden="true">📍</span>
+              <div style="width: 44px; height: 44px; border-radius: var(--radius-default); background-color: var(--color-surface-alt); border: 1px solid var(--color-outline); color: var(--color-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
               <div>
                 <h3 class="text-headline-sm" style="color: var(--color-primary); margin-bottom: 4px;">Operaciones en Guatemala</h3>
                 <p class="text-body-md" style="color: var(--color-text-muted);">
-                  - Depot Puerto Quetzal, Escuintla (Pacífico)<br />
-                  - Depot Santo Tomás de Castilla, Izabal (Atlántico)
+                  - Depot Puerto Quetzal (Litoral del Pacífico)<br />
+                  - Depot Santo Tomás de Castilla (Litoral Caribe / Atlántico)
                 </p>
               </div>
             </div>
