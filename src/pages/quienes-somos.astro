@@ -3,27 +3,27 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const values = [
   {
-    title: 'Integridad',
-    description: 'Actuamos con honestidad, transparencia y rectitud en cada compromiso y operación logística.'
-  },
-  {
-    title: 'Pasión',
-    description: 'Dedicación constante por entregar un servicio cercano, ágil y enfocado en la satisfacción del cliente.'
-  },
-  {
     title: 'Excelencia',
     description: 'Búsqueda de los más altos estándares de calidad y mejora continua en el manejo de contenedores.'
   },
   {
+    title: 'Integridad',
+    description: 'Actuamos con honestidad, transparencia y rectitud en cada compromiso y operación logística.'
+  },
+  {
     title: 'Seguridad',
     description: 'Prioridad absoluta en la protección del personal, las instalaciones y las operaciones.'
+  },
+  {
+    title: 'Pasión',
+    description: 'Dedicación constante por entregar un servicio cercano, ágil y enfocado en la satisfacción del cliente.'
   }
 ];
 ---
 
 <BaseLayout
   title="Quiénes somos | CONSERSA"
-  description="Conozca sobre CONSERSA, empresa guatemalteca fundada en 2004, su misión, visión, valores y pertenencia a Grupo Ultramar."
+  description="Conozca sobre CONSERSA, empresa guatemalteca fundada en 2004, su propósito, misión, visión, valores y pertenencia al grupo de empresas de Ultramar."
 >
   <!-- Page Header -->
   <section class="section-padding" style="background-color: var(--color-navy-deep); color: var(--color-text-inverse);">
@@ -54,7 +54,7 @@ const values = [
             CONSERSA inició sus operaciones en el año 2004 con el propósito de brindar servicios de soporte en la industria marítima del país, manteniendo presencia operativa en <strong>Puerto Quetzal</strong> y <strong>Santo Tomás de Castilla</strong>.
           </p>
           <p class="text-body-md" style="color: var(--color-text-muted); margin-bottom: 24px; line-height: 1.6;">
-            CONSERSA forma parte de <strong>Grupo Ultramar</strong>, lo que representa un respaldo regional para sus operaciones en Guatemala.
+            Somos parte del grupo de empresas de Ultramar, lo cual representa un respaldo regional para nuestras operaciones.
           </p>
 
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; background-color: var(--color-surface-alt); padding: 20px; border-radius: var(--radius-lg); border: 1px solid var(--color-outline);">
@@ -83,9 +83,20 @@ const values = [
     </div>
   </section>
 
-  <!-- Mission & Vision Cards -->
+  <!-- Purpose, Mission & Vision -->
   <section class="section-padding" style="background-color: var(--color-surface-alt);">
     <div class="container-max">
+      <!-- Propósito (Antes de Misión y Visión) -->
+      <div style="background-color: var(--color-surface); border: 1px solid var(--color-outline); border-left: 6px solid var(--color-safety-yellow); padding: 32px 36px; border-radius: var(--radius-lg); margin-bottom: 32px;">
+        <h2 class="text-headline-md" style="margin-bottom: 12px; display: flex; align-items: center; gap: 12px; color: var(--color-primary);">
+          <span>🌱</span> Propósito
+        </h2>
+        <p class="text-body-lg" style="color: var(--color-text-main); line-height: 1.6;">
+          "Contribuir a la calidad de vida de las personas a través del desarrollo sostenible del comercio exterior."
+        </p>
+      </div>
+
+      <!-- Misión & Visión Grid -->
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px;" class="mission-vision-grid">
         <!-- Misión -->
         <div style="background-color: var(--color-surface); border: 1px solid var(--color-outline); border-top: 4px solid var(--color-primary); padding: 36px; border-radius: var(--radius-lg);">
