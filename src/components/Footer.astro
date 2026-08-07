@@ -7,14 +7,22 @@ const platformUrl = 'https://www.consersa-gua.com/';
     <div class="footer-grid">
       <!-- Brand & Company Info -->
       <div class="footer-brand">
-        <img
-          src="/images/brand/consersa-logo.png"
-          alt="CONSERSA"
-          width="180"
-          height="54"
-          loading="lazy"
-          style="filter: brightness(0) invert(1);"
-        />
+        <a href="/" class="brand-logo" aria-label="CONSERSA Inicio" style="text-decoration: none;">
+          <img
+            src="/images/brand/consersa-isotipo.png"
+            alt="CONSERSA Isotipo"
+            width="56"
+            height="42"
+            loading="lazy"
+          />
+          <img
+            src="/images/brand/consersa-wordmark-white.svg"
+            alt="CONSERSA"
+            width="160"
+            height="22"
+            loading="lazy"
+          />
+        </a>
         <p class="text-body-md" style="color: var(--color-text-inverse-muted); margin-top: 16px; max-width: 300px; line-height: 1.6;">
           Soluciones integrales para la gestión, almacenaje y mantenimiento de contenedores en Guatemala.
         </p>
@@ -39,7 +47,7 @@ const platformUrl = 'https://www.consersa-gua.com/';
           <li><a href="/contacto">Contacto</a></li>
           <li>
             <a href={platformUrl} target="_blank" rel="noopener noreferrer" style="color: var(--color-safety-yellow); font-weight: 600;">
-              Acceso a plataforma ↗
+              Acceso a Yard ↗
             </a>
           </li>
         </ul>

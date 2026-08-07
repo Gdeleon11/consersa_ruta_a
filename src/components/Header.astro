@@ -19,13 +19,22 @@ const platformUrl = 'https://www.consersa-gua.com/';
 
 <header class="site-header" id="site-header">
   <div class="container-max header-inner">
-    <!-- Brand Logo (Recurso Oficial CONSERSA) -->
+    <!-- Brand Logo: Isotipo a la izquierda (más grande) + Wordmark a la derecha -->
     <a href="/" class="brand-logo" aria-label="CONSERSA Inicio">
       <img
-        src="/images/brand/consersa-logo.png"
-        alt="CONSERSA Logo"
-        width="180"
-        height="56"
+        src="/images/brand/consersa-isotipo.png"
+        alt="CONSERSA Isotipo"
+        class="brand-isotipo"
+        width="60"
+        height="44"
+        loading="eager"
+      />
+      <img
+        src="/images/brand/consersa-wordmark.svg"
+        alt="CONSERSA"
+        class="brand-wordmark"
+        width="170"
+        height="24"
         loading="eager"
       />
     </a>
@@ -56,7 +65,7 @@ const platformUrl = 'https://www.consersa-gua.com/';
         rel="noopener noreferrer"
         class="platform-btn"
       >
-        Acceso a plataforma
+        Acceso a Yard
       </a>
     </div>
 
@@ -86,12 +95,20 @@ const platformUrl = 'https://www.consersa-gua.com/';
   <div class="mobile-overlay" id="mobile-overlay"></div>
   <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Menú móvil">
     <div class="mobile-drawer-header">
-      <img
-        src="/images/brand/consersa-logo.png"
-        alt="CONSERSA Logo"
-        width="140"
-        height="44"
-      />
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img
+          src="/images/brand/consersa-isotipo.png"
+          alt="CONSERSA Isotipo"
+          width="48"
+          height="36"
+        />
+        <img
+          src="/images/brand/consersa-wordmark.svg"
+          alt="CONSERSA"
+          width="130"
+          height="18"
+        />
+      </div>
       <button
         type="button"
         class="mobile-toggle"
@@ -133,7 +150,7 @@ const platformUrl = 'https://www.consersa-gua.com/';
         class="platform-btn"
         style="margin-top: 16px; text-align: center;"
       >
-        Acceso a plataforma
+        Acceso a Yard
       </a>
     </nav>
   </aside>

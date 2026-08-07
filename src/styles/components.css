@@ -24,8 +24,14 @@
   text-decoration: none;
 }
 
-.brand-logo img {
-  height: 52px;
+.brand-isotipo {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-wordmark {
+  height: 24px;
   width: auto;
   object-fit: contain;
 }
